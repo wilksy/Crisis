@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-29",
+  "stat_summary": "NHS Blood and Transplant says men can give blood every 12 weeks and women every 16 weeks, because men generally have higher iron levels than women. That allows a regular male donor up to four donations a year, against about three for a woman.",
+  "stat_source_title": "NHS Blood and Transplant, 'Who can give blood' (blood.co.uk), accessed November 2026",
+  "stat_source_url": "https://www.blood.co.uk/who-can-give-blood/",
+  "male": {
+    "headline": "Britain's Bottomless Keg: Men Can Give Blood Every 12 Weeks, and All He's Had Back Is a Custard Cream",
+    "standfirst": "The NHS has confirmed that men's higher iron levels mean they can be tapped a third more often than women, a privilege that turns out to be paid entirely in orange squash.",
+    "image": "images/2026-11-29-male.jpg",
+    "image_caption": "Gavin, 44, at his twelve-week check-in. The squash is the full fee.",
+    "body_paragraphs": [
+      "It is official: under NHS Blood and Transplant rules, a man can give blood every 12 weeks, while a woman must wait 16. The reason, the service says, is that men generally have higher iron levels. Translated into plain English, the British male has been classified as a renewable resource.",
+      "That works out at up to four sessions a year for him against about three for her, meaning the dutiful man spends an extra afternoon every year lying on a reclining chair in a church hall, squeezing a foam heart while a nurse called Bev tells him he is “doing brilliantly”.",
+      "“I've got the reminder dates circled on the fridge calendar,” said Gavin, 44, from Stockport, a donor since his twenties. “Twelve weeks on the dot, the text comes: ‘We need you, Gavin.’ Nobody else in my life has ever said that to me. Then I give them nearly a pint and they give me a custard cream and tell me not to lift anything heavy. I've got a three-piece suite arriving Thursday.”",
+      "Critics say men should be proud to be so useful. Gavin says he is proud, but points out that his iron-rich blood is also why he was sent up the loft ladder the same evening, “because you've got more iron, love”.",
+      "Campaigners from Pints for Pints are demanding a loyalty card for every male donor, with the fifth bag earning a full packet of biscuits rather than one, a reserved parking space outside the community centre, and the legal right to say “I gave blood today” at least six times before tea."
+    ],
+    "pull_quote": "Twelve weeks on the dot, the text comes: ‘We need you, Gavin.’ Nobody else in my life has ever said that to me."
+  },
+  "female": {
+    "headline": "Not Moaning, Just Low on Iron: Women Must Wait 16 Weeks to Give Blood, and Still Got Up at Six to Do the Packed Lunches",
+    "standfirst": "The NHS has quietly put in writing that women generally run on less iron than men, which will come as no surprise to anyone who has said “I'm shattered” and been told to have an early night.",
+    "image": "images/2026-11-29-female.jpg",
+    "image_caption": "Lorraine, 47, between the packed lunches and the Co-op. Officially low on iron.",
+    "body_paragraphs": [
+      "Buried in NHS Blood and Transplant's donor rules is a bombshell: women must wait 16 weeks between donations, four weeks longer than men, because “men generally have higher iron levels than women”. The health service has, in other words, confirmed what Britain's women have been saying since the invention of the school run.",
+      "Household logistics experts say the implications are staggering. If women are officially working with less iron in the tank, then the woman who has done the big shop, found the PE kit and remembered Nan's birthday is not “a bit tired”. She is under-ironed, and doing it anyway.",
+      "“Every time I say I'm knackered, Steve suggests I ‘try a walk’,” said Lorraine, 47, from Swindon. “I've walked. I walked to the school, the chemist and the Co-op before nine. Now the NHS says I'm literally lower on iron, and they still let me make the tea. Steve's on his fourth donation of the year and he's had a lie-down after every one.”",
+      "When she does give blood, Lorraine notes, she is also the one who books the slot, sorts the childcare and remembers to eat beforehand, all for a single biscuit she ends up sharing with the youngest in the car park.",
+      "Campaigners from Iron Ladies are demanding an official NHS “Low Iron” lanyard to be worn at home, exempting the bearer from carrying the shopping in from the car, plus a national ban on telling any woman to “have an early night” until somebody else has emptied the dishwasher."
+    ],
+    "pull_quote": "Now the NHS says I'm literally lower on iron, and they still let me make the tea."
+  }
+}
