@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "stat_summary": "In a study of 1,200 episodes of spontaneous laughter overheard in public places, women laughed 126% more than the men they were talking to in mixed-sex conversations, and both men and women laughed more at male speakers than at female ones. Speakers laughed 46% more than their listeners on average, and only 10% to 15% of the remarks that came just before a laugh were judged even remotely humorous.",
+  "stat_source_title": "Laughter as an approach to vocal evolution: The bipedal theory, Robert R. Provine, Psychonomic Bulletin & Review (2016), reporting Provine (1993), Ethology",
+  "stat_source_url": "https://link.springer.com/article/10.3758/s13423-016-1089-3",
+  "male": {
+    "headline": "Britain's Unpaid Warm-Up Act: Everyone Laughs More at Men, and Keith Has Been Doing Twenty Minutes on the Gravy Since 1991",
+    "standfirst": "Scientists have confirmed that men are the nation's leading laugh-getters, which means every barbecue, christening and works do in the land is being quietly carried by a bloke with a bit about parking.",
+    "body_paragraphs": [
+      "A landmark study of 1,200 real laughs, secretly logged in student unions, shopping centres and on ordinary pavements, has found that both men and women laugh more at male speakers than at female ones. Researchers call men the “leading laugh getters”. Men call it what it is: a second job with no pay, no holiday and a crowd that has heard the one about the satnav before.",
+      "“Every Sunday dinner, it's on me,” said Keith, 52, from Wolverhampton. “Somebody says the gravy's a bit thick and the whole table turns and looks at me. Like I'm meant to have something. And I do have something. I've always got something. I've had something since 1991. Nobody ever asks what it costs me.”",
+      "The same research found that, when men and women talk to each other, women laugh 126 per cent more than the men they are talking to. In other words, the man responsible for the material is, by some distance, the person enjoying it least. Like the stand-up comedian, the sad clown and the dad doing the voice of the dog, he must deliver the goods with a straight face while everybody else has the fun.",
+      "Worse still, only 10 to 15 per cent of the remarks that set off a laugh were judged even remotely funny, which Keith says proves the sheer graft involved. “Getting a laugh out of ‘right, I'd better make a move’ takes timing,” he said. “That's thirty years on the circuit, that is. That's every wedding in the West Midlands.”",
+      "Campaigners from Banter Britain are demanding an appearance fee for every man who stands up to say a few words, a two-pint rider at all family gatherings, and a legal requirement that somebody else does “the bit about the Dartford Crossing” at least once a year, so that he can finally sit back and laugh at something himself."
+    ],
+    "pull_quote": "I've had something since 1991. Nobody ever asks what it costs me."
+  },
+  "female": {
+    "headline": "The Nation's Laugh Track: Women Laugh 126 Per Cent More Than the Men They're Talking To, and Most of It Wasn't Even a Joke",
+    "standfirst": "Science has finally established who has been propping up the nation's conversations, and it is the woman going “ha!” while a man explains the new one-way system.",
+    "body_paragraphs": [
+      "Researchers who secretly logged 1,200 bursts of everyday laughter have found that, when men and women talk to each other, women laugh 126 per cent more than the men they are talking to. Society calls this “being a good audience”. Women call it a shift.",
+      "And what are they laughing at? Overwhelmingly, nothing. Only 10 to 15 per cent of the remarks that came just before a laugh were judged even remotely humorous. Typical examples included “I've got to go now” and “There's Andre” – the complete works of a man who has not, at any point, attempted a joke.",
+      "“He said, ‘Right, I'll just pop the kettle on,’ and I laughed,” said Sharon, 49, from Doncaster. “Why did I laugh? It's a kettle. He's popped it on about four thousand times. It just came out of me, like a little ‘ha!’ on a spring. I've been laughing at Martin's kettle since 2004 and he now genuinely believes he's funny.”",
+      "Scientists say laughter is under minimal voluntary control, meaning women are not even choosing to do this. They have simply been fitted with the nation's studio audience as standard, with no off switch and no royalties. Every time a man in a fleece says “it's like Piccadilly Circus in here”, a woman somewhere is involuntarily providing the laugh track.",
+      "Campaigners from Not Even Funny, Gary are calling for a national Laugh Back Scheme, under which every unearned chuckle is logged and repaid in cups of tea, plus clear labelling on all male anecdotes stating, in advance, whether a punchline is actually coming."
+    ],
+    "pull_quote": "I've been laughing at Martin's kettle since 2004 and he now genuinely believes he's funny."
+  }
+}
