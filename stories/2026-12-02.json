@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "stat_summary": "In a study of 37 adults who cycled for an hour at 30°C, published in Experimental Physiology, men were found to be more efficient sweaters than women. Training boosted sweating in both sexes but more so in men, especially at higher intensities, and untrained women needed a higher body temperature than any other group before they started to sweat. The lead researcher suggested men's higher sweat rate may suit 'efficiency of action or labour', while women's lower sweat loss may help them conserve body fluid.",
+  "stat_source_title": "Men Perspire, Women Glow, The Physiological Society (2010), on Ichinose-Kuwahara et al., 'Sex differences in the effects of physical training on sweat gland responses during a graded exercise', Experimental Physiology 95(10)",
+  "stat_source_url": "https://www.physoc.org/news_article/men-perspire-women-glow/",
+  "male": {
+    "headline": "Britain's Overworked Radiator: Men Are Officially Better at Sweating, and Darren Is Being Shamed for It at the Christmas Party",
+    "standfirst": "Scientists have confirmed that the damp patch on the back of every British dad's Christmas jumper is not a hygiene failing but a precision cooling system built for hard graft, and nobody has said thank you.",
+    "image": "images/2026-12-02-male.jpg",
+    "image_caption": "Darren, 52, mid-Macarena, operating at peak efficiency.",
+    "body_paragraphs": [
+      "For decades the British male has been mocked for it: the glistening forehead at the carvery, the tide mark under the arms of the work shirt, the soft squelch of a man who has just carried a sofa up two flights of stairs. Now science has stepped in. Researchers who made men and women cycle for an hour in a 30°C room found that men are simply more efficient at sweating, and that training makes them better at it still.",
+      "The study's lead researcher even suggested men's higher sweat rate may be a strategy for 'greater efficiency of action or labour'. In plain English: that is not a stain, it is a cooling system. It is the bloke equivalent of a fan whirring on a laptop that is doing all the actual work.",
+      "“I did one Slade song on the dance floor and Karen from Payroll handed me a napkin like I'd been in an accident,” said Darren, 52, a warehouse supervisor from Stockport. “That's not an accident, Karen. That's engineering. Formula One cars get a round of applause for overheating less than I do.”",
+      "Campaigners from the newly formed Campaign for Real Perspiration are demanding that the phrase 'sweating like a pig' be replaced with 'cooling like a professional', and that every office Christmas party provide a designated Radiator Corner with a standing fan and a towel warmer, for the dignity of the men who keep the nation's dance floors moving.",
+      "Until then, Britain's most efficient men will carry on as they always have: quietly, damply, and with one arm clamped very firmly to their side for the group photo."
+    ],
+    "pull_quote": "That's not an accident, Karen. That's engineering."
+  },
+  "female": {
+    "headline": "Slow-Roasted and Told She's Glowing: Women Must Get Hotter Before They Can Even Start to Sweat, and Bev Has Had Her Coat On Since Ten",
+    "standfirst": "Science has finally exposed the cruel truth behind the old line that 'women glow': her built-in cooling system doesn't switch on until she's already halfway to Gas Mark 4.",
+    "image": "images/2026-12-02-female.jpg",
+    "image_caption": "Bev, 49, aisle six, 38 minutes into the coat dilemma.",
+    "body_paragraphs": [
+      "Generations of British women have been told that while men sweat, ladies merely 'glow'. It sounded like a compliment. It was, it turns out, a cover-up. Researchers who had men and women cycle for an hour in a 30°C room found that untrained women had to get hotter than anyone else before they started sweating at all.",
+      "In other words, while he is happily dripping away his excess heat, she is slowly cooking with the lid on. The lead researcher said women are 'at a disadvantage when they need to sweat a lot', and suggested their lower sweat loss may be an evolutionary trick to conserve body fluid. So she is not just hot. She is being sensible about it, internally, without any thanks.",
+      "“Every December it's the same,” said Bev, 49, a dental receptionist from Kettering, standing in a department store with her coat, scarf and three carrier bags. “It's minus two outside and tropical in here. I can't take the coat off because I've got nowhere to put it, and I can't sweat because apparently my body's saving it for a drought. I'm not glowing. I'm on a low simmer.”",
+      "Campaigners are now calling for every shop in Britain to install a Coat Crèche by the entrance, for retail thermostats to be set by a committee of women over 45, and for the word 'glow' to be formally reclassified as 'slow-roast'.",
+      "Until then, Britain's women will carry on doing their Christmas shopping the only way they can: red in the face, bone dry, and quietly wondering why he's allowed to just drip."
+    ],
+    "pull_quote": "I'm not glowing. I'm on a low simmer."
+  }
+}
