@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-03",
+  "stat_summary": "In a Swedish study of 704 randomly selected adults aged 18 to 70, published in Behaviour Research and Therapy, 12.1% of women had a phobia of spiders or snakes, compared with 3.3% of men, nearly four times as many. To count as a phobia, the fear had to be out of conscious control, interfere with daily life and lead the person to avoid the thing they feared. Women also gave higher fear ratings than men for every object and situation tested.",
+  "stat_source_title": "Fredrikson M, Annas P, Fischer H, Wik G, 'Gender and age differences in the prevalence of specific fears and phobias', Behaviour Research and Therapy 34(1), 1996 (PubMed abstract)",
+  "stat_source_url": "https://pubmed.ncbi.nlm.nih.gov/8561762/",
+  "male": {
+    "headline": "Britain's Unpaid Pest Control: Women Are Nearly Four Times as Likely to Have a Spider Phobia, and Gary Has Been On Call With a Pint Glass Since 1998",
+    "standfirst": "Science has confirmed what every British bloke halfway up a loft ladder already knew: when there's a spider in the bauble box, he is the emergency service, and nobody has ever once said thank you.",
+    "image": "images/2026-12-03-male.jpg",
+    "image_caption": "Gary, 47, glass raised, awaiting further instructions from downstairs.",
+    "body_paragraphs": [
+      "It begins every December with a scream from the landing and ends, as it always has, with a man in a fleece holding an upturned pint glass at arm's length like it contains plutonium. Now researchers have finally explained why it is always him. In a study of 704 adults, 12.1 per cent of women had a phobia of spiders or snakes, against just 3.3 per cent of men. With Britain's snake population largely confined to heathland and the reptile house at Chester Zoo, that leaves one creature, and one man.",
+      "The household maths is brutal. When one person in the home is nearly four times as likely to be physically unable to share a room with the thing, the other person becomes the emergency service by default. No training. No uniform. No pension. Frequently no trousers, because it is half eleven at night and the thing is in the bath.",
+      "“I've been on call since 1998,” said Gary, 47, a plasterer from Swindon. “Pint glass, postcard, out the back door, and it's back in by the time I've put the kettle on. Same spider, I reckon. We're on first-name terms. He's called Kevin. I'm not brave. I'm just the only one in the house who isn't stood on a chair.”",
+      "The newly formed Campaign for Real Arachnid Response is demanding a Long Service Medal for any man with 20 years of spider duty, a complimentary pint glass and postcard taped to every box of Christmas decorations sold in Britain, and a formal ban on the phrase “just squash it” being shouted from another room by someone who has never squashed anything.",
+      "Until then, Britain's spider men will carry on as they always have: up the loft, glass in hand, and with nobody ever asking whether the 3.3 per cent are all right either."
+    ],
+    "pull_quote": "I'm not brave. I'm just the only one in the house who isn't stood on a chair."
+  },
+  "female": {
+    "headline": "Phobia, Not Panto: Women Are Nearly Four Times as Likely to Have a Spider Phobia, and Lorraine Has Been on the Chair Since the Baubles Came Down",
+    "standfirst": "Science has proved that her spider terror is a genuine, measurable, out-of-her-control phobia, which makes “stop being dramatic” officially the wrong answer.",
+    "image": "images/2026-12-03-female.jpg",
+    "image_caption": "Lorraine, 44, minute forty, still on the chair.",
+    "body_paragraphs": [
+      "For generations, British women who find a spider in the bath have been told they are overreacting, being dramatic and, most insultingly of all, that “it's more scared of you than you are of it”. Science has now examined the evidence. It is not.",
+      "Researchers found that 12.1 per cent of women had a phobia of spiders or snakes, compared with 3.3 per cent of men. Crucially, to count, the fear had to be out of conscious control, interfere with daily life and make the sufferer avoid the creature altogether. That is not a performance. That is a diagnosis. Roughly one woman in eight genuinely cannot help it, which makes laughing at her about as fair as laughing at someone for sneezing.",
+      "“I opened the bauble box and one was sat in the angel like it was paying rent,” said Lorraine, 44, a school office manager from Doncaster, speaking from the top of a dining chair. “Steve wandered in, said ‘it's only a little one’ and went back to the darts. A little one! The Titanic was hit by a little bit of ice.”",
+      "The same study found women gave higher fear ratings than men for every object and situation tested, meaning that in most homes she is the household's early-warning system, spotting the threat while he is still looking for the remote. Campaigners are demanding that “it's more scared of you” be withdrawn as misinformation, that spiders be legally required to vacate all Christmas decorations by 1 December, and that any partner who says “it's only a little one” must sleep in the room with it.",
+      "Until then, Lorraine will remain on the chair, in her dressing gown, holding a rolled-up newspaper she has absolutely no intention of using."
+    ],
+    "pull_quote": "The Titanic was hit by a little bit of ice."
+  }
+}
