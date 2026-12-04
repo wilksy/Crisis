@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "stat_summary": "In England and Wales in 2023, the median age for men entering an opposite-sex marriage was 34.8 years, compared with 33.0 years for women, a gap of 1.8 years. Both are among the highest median ages ever recorded.",
+  "stat_source_title": "Marriages and civil partnerships in England and Wales: 2023, Office for National Statistics",
+  "stat_source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/marriagecohabitationandcivilpartnerships/bulletins/marriagesinenglandandwalesprovisional/2023",
+  "male": {
+    "headline": "Saving Private Ryan's Deposit: Men Forced to Wait Until 34.8 Before They're Allowed Down the Aisle",
+    "standfirst": "Official figures reveal British grooms are kept in a gruelling 22-month qualifying round of savings jars, spreadsheets and \"getting the car sorted\" before anyone will let them marry.",
+    "image": "images/2026-12-04-male.jpg",
+    "image_caption": "Darren, 34, month nineteen of the coin jar.",
+    "body_paragraphs": [
+      "The Office for National Statistics has confirmed what every bloke staring at a Hargreaves Lansdown app already suspected: men are being made to wait. The median British groom is now 34.8 years old on his wedding day – a full 1.8 years older than the median bride, who walks up the aisle at a sprightly 33.0.",
+      "Experts say the gap is no accident. Despite it being the 2020s, the unwritten rules still require the man to arrive at marriage \"established\": the ring paid for, the deposit saved, the career \"going somewhere\" and, crucially, a car that does not make that noise on roundabouts. That paperwork takes time, and the time comes out of his twenties.",
+      "\"I've been saving for the ring since the Euros,\" said Darren, 34, from Kettering, gesturing at a two-litre jar of coppers on the kitchen table. \"Her dad asked what my five-year plan was. I'm still on year three of the five-year plan to get a five-year plan.\"",
+      "Campaigners from the newly formed Grooms Against Delay are demanding a government-backed Help to Propose ISA, a 22-month rebate on stag-do costs and the official reclassification of a man's spreadsheet titled RING_FINAL_v7 as \"a love letter\".",
+      "Until then, Britain's would-be husbands will keep grinding away in the qualifying rounds, quietly checking the price of platinum and wondering whether a Haribo ring would hold up in court."
+    ],
+    "pull_quote": "I'm still on year three of the five-year plan to get a five-year plan."
+  },
+  "female": {
+    "headline": "Waiting Room of the Heart: Women Ready to Marry 22 Months Before the Men Finally Turn Up",
+    "standfirst": "New official figures expose the national scandal of the British bride kept in a holding pattern for nearly two years while her boyfriend \"just gets a few things sorted\".",
+    "image": "images/2026-12-04-female.jpg",
+    "image_caption": "Leanne, 33, who thought this was it. It was his phone.",
+    "body_paragraphs": [
+      "Official statistics have finally put a number on the longest wait in British public life. The median bride is 33.0 when she marries, but the median groom is 34.8 – meaning women are, on average, ready a full 1.8 years before the men catch up. That is roughly 22 months, or, as one woman put it, \"two Christmases at his mum's with no ring\".",
+      "Analysts point out that in most opposite-sex couples it is still the man who does the asking, leaving women with no choice but to sit, wait and interpret every reach into a jacket pocket as a potential life event.",
+      "\"We went to the Harvester for our anniversary and he went into his inside pocket,\" said Leanne, 33, from Stockport. \"I put my wine down. I fixed my hair. He got his phone out to check the darts.\"",
+      "Campaigners are demanding a statutory Proposal Deadline, a national hotline for reporting suspicious pocket activity, and compensation at the standard rate of one Pandora charm per month waited.",
+      "Until then, Britain's brides-in-waiting will keep clearing their diaries, keeping their nails done and never, ever being told what's in the little box in his sock drawer."
+    ],
+    "pull_quote": "I put my wine down. I fixed my hair. He got his phone out to check the darts."
+  }
+}
