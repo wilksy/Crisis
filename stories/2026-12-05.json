@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "stat_summary": "In an analysis of American Time Use Survey sleep diaries from 53,689 people, published in PLOS ONE in 2017, men were typically later chronotypes ('night owls') than women before the age of 40, but earlier types after 40. At their latest, in their late teens, the average weekend midpoint of sleep was 4:27am for women (at 18.4 years) and 4:40am for men (at 19.2 years).",
+  "stat_source_title": "Fischer et al., 'Chronotypes in the US – Influence of age and sex', PLOS ONE (2017)",
+  "stat_source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178782",
+  "male": {
+    "headline": "Born to Lie In: Science Confirms Young Men's Body Clocks Run Late, and Callum Has Been Called 'Lazy' Every Saturday Since Year Nine",
+    "standfirst": "A study of more than 53,000 sleepers has found men under 40 are biologically wired as night owls, raising grave questions about a nation that insists on doing the big shop at 8.30am.",
+    "image": "images/2026-12-05-male.jpg",
+    "image_caption": "Callum, 26, receiving his fourth 'are you up yet' of the morning.",
+    "body_paragraphs": [
+      "For decades he has been told to \"get up, the day's half gone\". Now peer-reviewed science has finally come to his rescue. Researchers analysing the sleep diaries of 53,689 people found that men are typically later chronotypes than women right up until the age of 40, with the average young man's weekend sleep not even reaching its midpoint until 4:40am.",
+      "In other words, when a 22-year-old emerges at 11.15am holding a bowl of Crunchy Nut, he is not idle. He is on time. It is the rest of the country, with its 9am B&Q openings and its 10am car-boot sales, that is running early.",
+      "\"My mum hoovers outside my door at half seven like it's a military operation,\" said Callum, 26, a warehouse picker from Swindon, still horizontal at the time of interview. \"Turns out I'm not lazy, I'm just on a different time zone. I'm basically Australian.\"",
+      "Campaigners from the newly formed Owls Not Idlers movement are demanding that Saturday officially begins at 11am for men under 40, that brunch be legally recognised as breakfast, and that any parent shouting \"It's gone ten!\" up the stairs be required to cite a peer-reviewed source.",
+      "Until then, Britain's young men will go on fighting their own biology every weekend, blinking at the curtains and quietly wondering why nobody ever schedules five-a-side for 2am, when they're at their absolute peak."
+    ],
+    "pull_quote": "Turns out I'm not lazy, I'm just on a different time zone. I'm basically Australian."
+  },
+  "female": {
+    "headline": "The Dawn Shift Nobody Signed Up For: Women's Body Clocks Run Earlier Until 40, Then He Turns Into a Lark and Starts Narrating the Bins at 5.45am",
+    "standfirst": "A major sleep study shows women are the earlier risers for most of adult life, which means they've been doing the dog, the kettle and the lunchboxes for two decades, right up until the men start getting up early just to talk to them about the weather.",
+    "image": "images/2026-12-05-female.jpg",
+    "image_caption": "Tracey, 47, on her nineteenth consecutive year of being 'the morning person'.",
+    "body_paragraphs": [
+      "It is official: she was always going to be the one who got up. Researchers who analysed the sleep diaries of 53,689 people found women are typically earlier chronotypes than men until the age of 40, which means that for twenty years the household's dawn shift has been allocated by biology, not by a fair rota.",
+      "So while his body clock was busy giving him a doctor's note for lying in until eleven, hers was waking her before the dog. The kettle, the school bags, the frantic hunt for a PE sock: all of it fell to whoever was awake, and the science says that was her.",
+      "Then comes the betrayal. After 40, the same study found, men flip to becoming the earlier types. \"Twenty years I begged him to get up with the kids,\" said Tracey, 47, a dental receptionist from Stockport. \"Now the kids have left and he's up at quarter to six, opening and closing the fridge and telling me the recycling's been moved to Thursdays. I finally get to lie in and he's turned into a cockerel.\"",
+      "Campaigners from Larks Against Injustice are demanding a statutory First-Up Rota for all couples, a retrospective payment of 7,300 lie-ins for every woman over 40, and a ban on any man in his fifties saying \"Might as well get up now, I'm awake\" before 7am.",
+      "Until then, Britain's women will keep doing what they have always done: getting up first, letting the dog out, and quietly realising that the only period of their lives in which they could have slept in was 1997."
+    ],
+    "pull_quote": "I finally get to lie in and he's turned into a cockerel."
+  }
+}
