@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "stat_summary": "In a study of more than 4.6 million people on UK GP records in 2012, 3.97% of men had been diagnosed with gout compared with 1.05% of women, making men nearly four times as likely to have it. Men had more gout at every age, but the gap was widest at 35 to 39 (11.2 men for every woman) and narrowed to 2.5 to one among people over 90.",
+  "stat_source_title": "Kuo et al., 'Rising burden of gout in the UK but continuing suboptimal management: a nationwide population study', Annals of the Rheumatic Diseases (2015)",
+  "stat_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4392307/",
+  "male": {
+    "headline": "Toe-tal Injustice: Men Are Nearly Four Times as Likely to Get Gout, and Martin Is Still Being Called Henry VIII Over a Single Pig in Blanket",
+    "standfirst": "A study of 4.6 million Britons shows the gap holds at every age, including teenagers who have never seen a decanter, so why does every man with a swollen toe get treated like a port-soaked Tudor squire?",
+    "image": "images/2026-12-06-male.jpg",
+    "image_caption": "Martin, 52, and the toe tent he built from a Crunchy Nut box.",
+    "body_paragraphs": [
+      "Peer-reviewed research has confirmed what every bloke with his foot up on a pouffe has been trying to say since Boxing Day: gout is not a moral failing. Across more than 4.6 million people on UK GP records, 3.97 per cent of men had been diagnosed with it, against just 1.05 per cent of women.",
+      "Crucially, the study found men had more gout in every age group, right down to the under-20s. These are young men whose only experience of fine wine is a WKD Blue at a cousin's christening, and they are still outnumbering the girls. That is not gluttony. That is the male body quietly stockpiling agony like a doomsday prepper.",
+      "“I had one pig in blanket. One,” said Martin, 52, a forklift driver from Kettering, who has spent the past four days with his foot under a toe tent made from a cereal box. “My toe reacted like I'd eaten the whole pig and the blanket. Then my brother-in-law walks in, sees my foot, and goes, ‘Steady on, Your Majesty.’ He's had three helpings of trifle. His toes are fine. Where's the justice?”",
+      "Worse, the disease peaks at 11.2 men for every woman between the ages of 35 and 39, precisely when a man is expected to carry a sleeping toddler up the stairs, assemble a trampoline and attend a stag do in Bratislava. Even the weight of the duvet is now classed, in many households, as a hostile act.",
+      "Campaigners from the newly formed Men Against Tudor Comparisons are demanding that the word ‘port’ be banned from all GP surgeries, that toe tents be available free on the NHS, and that every portrait of Henry VIII carry a small plaque reading ‘He may simply have been unlucky.’"
+    ],
+    "pull_quote": "My toe reacted like I'd eaten the whole pig and the blanket."
+  },
+  "female": {
+    "headline": "Not Her Shoes, Thank You: Women's Gout Gap Shrinks From 11-to-1 to 2.5-to-1 With Age, and Pauline Has Been Told to Stop Wearing Heels to Zumba",
+    "standfirst": "Women spend decades being told gout is a bloke's disease, only for the numbers to quietly catch up with them in later life, by which point nobody, least of all the doctor, believes a word they say.",
+    "image": "images/2026-12-06-female.jpg",
+    "image_caption": "Pauline, 68, with the party shoes that are getting the blame.",
+    "body_paragraphs": [
+      "For forty years, the women of Britain have been sold a lie: gout is a man's disease. A study of 4.6 million people on UK GP records does show 3.97 per cent of men with it against 1.05 per cent of women. But read on and the female ‘immunity’ turns out to have an expiry date.",
+      "Between 35 and 39, men outnumber women 11.2 to one. By the over-90s, the ratio has collapsed to just 2.5 to one. In other words, women spend their middle years nursing the nation's throbbing toes, then age into the very condition they were promised they'd never get, armed only with a stereotype about Tudor kings.",
+      "“I've spent four decades watching Derek milk his big toe like it was a war wound,” said Pauline, 68, a retired dinner lady from Rotherham. “I've fetched the frozen peas, I've built the duvet ramp, I've cancelled two caravan holidays. Then mine goes, and the GP looks at me and asks if I've been wearing heels to Zumba. I do aqua aerobics, Doctor. In bare feet.”",
+      "Experts in this newspaper's imagination say late-life female gout suffers from a crippling image problem. When a man limps into the Christmas party, he gets a chair and a sympathetic nickname. When a woman does it, three separate relatives tell her she should have ‘gone up half a size’.",
+      "The Women's Toe Truth Campaign is demanding a gender-neutral rebrand of the condition (current shortlist: ‘Big Toe Syndrome’ or ‘Derek's Revenge’), the immediate retirement of the phrase ‘Is it your bunion, love?’, and a portrait of an ordinary Rotherham grandmother to hang beside every painting of Henry VIII."
+    ],
+    "pull_quote": "I do aqua aerobics, Doctor. In bare feet."
+  }
+}
