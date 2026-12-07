@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-07",
+  "stat_summary": "A 2016 review of the science of crying, published in Emotion Review, reports that adult women in Western countries cry two to four times more often than men. It also found that women cry much more than men in conflict situations, while men cry relatively more often for positive reasons.",
+  "stat_source_title": "Vingerhoets & Bylsma, 'The Riddle of Human Emotional Crying: A Challenge for Emotion Researchers', Emotion Review (2016)",
+  "stat_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6402489/",
+  "male": {
+    "headline": "Happy Tears Only: Science Proves Men Save Their Crying for the Good Stuff, and Steve Is Still Being Mocked for Losing It at Third Sheep",
+    "standfirst": "Women may cry two to four times as often, but researchers found men cry relatively more for positive reasons, so why is every bloke who welled up at a nativity play treated like a burst water main?",
+    "image": "images/2026-12-07-male.jpg",
+    "image_caption": "Steve, 47, moments after the line “Baa.”",
+    "body_paragraphs": [
+      "For decades the British man has been told he is an emotional fridge: cold, humming quietly in the corner and only opened at mealtimes. Now a review of the science of crying, published in the journal Emotion Review, has exposed the truth. Men do cry. They just spend it on joy.",
+      "Researchers found that adult women in Western countries cry two to four times more often than men, but that men cry relatively more often for positive reasons. In other words, the male tear is not wasted on the bus, the gas bill or a slow-loading printer. It is a premium product, released only for penalty shootouts, rescue dogs and small children dressed as livestock.",
+      "“She said one word. ‘Baa.’ One word, and I went like the Hoover Dam,” said Steve, 47, a scaffolder from Wigan, who was filming his daughter's debut as Third Sheep at St Barnabas Primary. “I was crying because I was proud. Happy tears. Top-shelf tears. And the dad next to me says, ‘You all right, big man? Need a minute?’ No, Craig. I need you to respect the sheep.”",
+      "Campaigners say men are trapped in a cruel paradox. If they don't cry, they are “emotionally unavailable”. If they finally cry at something lovely, a sister-in-law films it and it appears in the family WhatsApp group with three laughing emojis and the caption “bless him”. Steve's clip has now been viewed 41 times, including twice by his own mother.",
+      "The Men's Joyful Weeping Alliance is now calling for a national Happy Tears Amnesty, under which any man crying at a nativity, a wedding first dance or the bit in Toy Story 3 with the furnace may not be asked if he is “all right” for at least ten minutes. They also want school halls to provide a designated Dad Weeping Zone, ideally behind the tea urn."
+    ],
+    "pull_quote": "I was crying because I was proud. Happy tears. Top-shelf tears."
+  },
+  "female": {
+    "headline": "Not Sad, Livid: Women Cry Far More in Arguments, and Donna Would Like It Noted That She Is Still Winning This One About the Dishwasher",
+    "standfirst": "Women cry two to four times as often as men and much more in conflict situations, meaning a huge share of Britain's female tears are not sadness at all but pure, distilled, someone-has-put-the-mugs-on-the-bottom-rack fury.",
+    "image": "images/2026-12-07-female.jpg",
+    "image_caption": "Donna, 44, presenting Exhibit A: a mug on the bottom rack.",
+    "body_paragraphs": [
+      "It is the oldest trick in the domestic playbook. A woman is mid-argument, clearly right, three points ahead on the facts, and then her eyes go a bit shiny. Instantly the man adopts the soft voice of a hostage negotiator and says, “There's no need to get upset.” The argument is over. She has somehow lost.",
+      "Now science has blown the whistle. A review of crying research published in Emotion Review found that women cry two to four times more often than men, and that women cry much more than men do in conflict situations. Britain's women are not crying because they are fragile. They are crying because they are in a row, and the row is with someone who has once again balanced a wok on top of the wine glasses.",
+      "“These are not sad tears. These are rage leaking out of my face,” said Donna, 44, a school receptionist from Swindon, who was pointing at a mug in the bottom rack of the dishwasher when the tears started. “I'd been explaining the rack system since October. He looked at my eyes, went all gentle and said, ‘Let's leave it till you've calmed down.’ I was calm. I was surgically calm. My tear ducts just have a mind of their own.”",
+      "Experts in the Swindon area, by which we mean Donna's sister Michelle, warn that the nation's women are being cheated out of thousands of victories a year by what she calls “the wet-eye technicality”. Michelle estimates that she personally has lost every argument about the loft since 2009 at the exact moment she was most correct.",
+      "The Furious Not Fragile campaign is demanding that frustration tears be legally reclassified as “an escalation, not a surrender”, and that any partner who responds to them with the words “calm down” must automatically concede the point and reload the dishwasher properly while she watches."
+    ],
+    "pull_quote": "These are not sad tears. These are rage leaking out of my face."
+  }
+}
