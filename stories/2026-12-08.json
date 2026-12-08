@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-08",
+  "stat_summary": "In a review of the evidence published in the BMJ's Christmas 2017 issue, Kyle Sue found that men appear to have weaker immune responses to viral respiratory infections than women: Hong Kong data for seasonal flu from 2004 to 2010 showed men had a higher risk of hospital admission, and studies suggest women respond more strongly to flu vaccination and report more local and whole-body reactions to the jab. In an unscientific survey of 2,131 readers of a popular magazine, cited in the same review, men said they took an average of three days to recover from a viral respiratory illness, compared with 1.5 days for women.",
+  "stat_source_title": "Kyle Sue, 'The science behind “man flu”', BMJ 2017;359:j5560 (Christmas 2017)",
+  "stat_source_url": "https://www.bmj.com/content/359/bmj.j5560",
+  "male": {
+    "headline": "He Wasn't Exaggerating, He Was Immunologically Outgunned: Science Backs Man Flu, and Graham Would Like His Bell Back",
+    "standfirst": "A review in the BMJ suggests men really do have weaker immune responses to colds and flu, so why is every bloke on the sofa with a Lemsip being treated like he's auditioning for EastEnders?",
+    "image": "images/2026-12-08-male.jpg",
+    "image_caption": "Graham, 52, on day two of what doctors have not ruled out.",
+    "body_paragraphs": [
+      "For generations the British man has been accused of the most despicable crime in the household rulebook: having a cold and mentioning it. The words “man flu” are now in the Oxford dictionary, defined as a minor ailment experienced by a man “regarded as exaggerating the severity of the symptoms”. Regarded by whom, exactly? Nobody asked the man. He was asleep under a fleece.",
+      "Now the BMJ, which is a real medical journal and not a Facebook group, has examined the evidence and found that men appear to have weaker immune responses to viral respiratory infections than women. Hong Kong flu data showed men had a higher risk of ending up in hospital. In one survey men reported needing three days to recover, against a day and a half for women. That isn't drama. That is a body fighting with one arm tied behind its back and a box of Kleenex Balsam in the other.",
+      "“I rang the little bell once. Once. For a Lemsip and some sympathy,” said Graham, 52, a driving instructor from Kettering, who has been on the sofa since Sunday under the tartan throw his mother left them. “She came in, looked at me and said, ‘Is this a bell situation, Graham?’ And then she took the bell. Confiscated it. I'm biologically disadvantaged and now I've got to shout.”",
+      "Graham's GP has not formally diagnosed man flu, but has also, crucially, not ruled it out. He has since cancelled two lessons, a darts night and his turn to do the big Tesco, and says the thermometer “would be higher if I'd been allowed to leave it in for a proper amount of time”.",
+      "The Campaign for Immunological Fairness (Men's Division) is now demanding that man flu be reclassified from “a joke” to “a condition”, that every man with a temperature of 37.4C or above be entitled to the remote, the good blanket and full custody of the bell, and that the phrase “I had it last week and still went to work” be banned from all homes until the Lemsip has kicked in."
+    ],
+    "pull_quote": "I'm biologically disadvantaged and now I've got to shout."
+  },
+  "female": {
+    "headline": "The Nation's Better Immune System: Women Fight Off Flu in Half the Time, Get the Worse Arm From the Jab, and Julie Is Still Doing the Soup Run",
+    "standfirst": "Women's immune systems respond more strongly to viruses and vaccines, which apparently means doing all the hard biological work, getting the sore arm as a reward and then carrying a tray up the stairs to a man ringing a bell.",
+    "image": "images/2026-12-08-female.jpg",
+    "image_caption": "Julie, 46, on her fourth delivery of the morning, with a sore arm she has mentioned to no one.",
+    "body_paragraphs": [
+      "It turns out the women of Britain have been running a superior immune system all along, and nobody even said thank you. A review in the BMJ found that men appear to have weaker immune responses to viral respiratory infections, while women respond more strongly to flu vaccination and report more reactions to the jab itself.",
+      "Read that again. Women's bodies are working so hard that even the flu jab hits them harder. Every autumn, millions of women queue at Boots, roll up a sleeve, get the throbbing arm and the slightly shivery evening that come with a properly keen immune system, and then go home and make tea. In one survey, women said they recovered from a cold or flu in a day and a half. Men said three. Somebody had to get up on day two, and it was never going to be him.",
+      "“My immune system did its job, so now I've got a second job,” said Julie, 46, a dental nurse from Stockport, pictured carrying soup, a hot water bottle and a fresh box of Balsam up the stairs for the fourth time before 10am. “I had my jab Thursday. My arm felt like it had been kicked by a donkey. Did I ring a bell? No. Because I haven't got a bell. He's got the bell.”",
+      "Experts, by which we mean Julie's next-door neighbour Sandra, describe it as the immunity penalty: the better your body is at fighting off a virus, the more likely you are to be the one left standing, and therefore the one asked whether there's any more of that nice soup. Sandra says she has not been allowed to be properly ill since 1997, when she was “poorly for a morning” and he heated a tin of beans in the tin.",
+      "The Strong Arm Campaign is calling for a national Sore Arm Allowance, granting any woman who has had her flu jab 48 hours on the sofa with the remote, the good blanket and full possession of whatever bell is in the house. It also wants the phrase “you're lucky, you never get ill” reclassified as “a provocation”."
+    ],
+    "pull_quote": "My immune system did its job, so now I've got a second job."
+  }
+}
