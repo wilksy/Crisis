@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-09",
+  "stat_summary": "In a Penn State study of 246 adults (99 men), published in Food Quality and Preference in 2015, men rated their liking of every spicy food tested significantly higher than women did. But men's liking was more strongly tied to Sensitivity to Reward, which the researchers suggest reflects extrinsic, possibly social, motivation such as the link between chilli and machismo, while women's liking and intake were tied to Sensation Seeking, suggesting they eat spicy food for its own sake. The burning sensation also appeared to be more of a deterrent for men.",
+  "stat_source_title": "Byrnes & Hayes, 'Gender differences in the influence of personality traits on spicy food liking and intake', Food Quality and Preference, 2015",
+  "stat_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4316214/",
+  "male": {
+    "headline": "Braver Than the Burn: Science Proves the Chilli Hurts Men More, Yet They Still Order the Phall, and Lee Has Been Crying Into a Cobra Since Half Seven",
+    "standfirst": "Men like spicy food more than women, and new research suggests the burn puts them off more too, so why is every bloke sweating through his Christmas jumper at the works curry treated as a punchline rather than a war hero?",
+    "image": "images/2026-12-09-male.jpg",
+    "image_caption": "Lee, 38, eleven minutes into a phall he describes as 'manageable'.",
+    "body_paragraphs": [
+      "It is the third week of December, the works do has moved on to the curry house, and somewhere in Britain a man in a light-up reindeer jumper has just said the five most courageous words in the English language: “I'll have the phall, mate.”",
+      "Now scientists at Penn State have confirmed what the rest of the table has been too busy filming to notice. Men rated their liking of every single spicy dish tested significantly higher than women did, and yet the burn appeared to be more of a deterrent for them. Read that again. It hurts them more, and they go back in anyway. In any other walk of life that is called bravery, and there would be a medal involved.",
+      "“My eyes went at the first poppadom chutney, my nose went at the second forkful, and by the time the naan came I'd lost all feeling in my lips and one ear,” said Lee, 38, a plasterer from Wolverhampton, who was still working through the dish when the dessert menus arrived. “Did I stop? I did not stop. I've done fourteen years of ceilings. A curry is not going to beat me in front of Dean from accounts.”",
+      "The researchers suggest men's love of chilli is tied more closely to reward, possibly the age-old link between hot food and machismo. Lee's colleagues saw it as an opportunity for content. The clip, titled ‘Lee vs The Phall (Part 3)’, has been shared in the group chat 41 times, and nobody has once asked if he is all right, or offered him the yoghurt from the raita.",
+      "The Campaign for Capsaicin Courage is now demanding that every curry house display a Roll of Honour for men who finish the hottest dish, that the free After Eight be upgraded to a pint of milk and a hug, and that the phrase “you didn't have to order it” be recognised in law as kicking a man while he is down."
+    ],
+    "pull_quote": "A curry is not going to beat me in front of Dean from accounts."
+  },
+  "female": {
+    "headline": "Hot for Herself, Thank You: Women Eat Chilli Because They Actually Like It, Not for a Round of Applause, and Michelle Has Been Handed the Korma Again",
+    "standfirst": "Research suggests women's love of spicy food comes from within rather than from an audience, which apparently means quietly eating a madras while the man opposite turns purple, gets a standing ovation and is filmed for the group chat.",
+    "image": "images/2026-12-09-female.jpg",
+    "image_caption": "Michelle, 43, receiving a korma she did not order, for the fourth Christmas running.",
+    "body_paragraphs": [
+      "There is a woman in every curry house in Britain this month who ordered a lamb madras with extra green chillies, ate it without fuss, and is now watching a waiter slide a creamy korma in front of her because “that one must be yours, love”.",
+      "Science has finally taken her side. Researchers at Penn State found that men's liking of spicy food was linked more strongly to reward, which they suggest could be the learned social payoff of looking hard in front of your mates. In women, it was linked to sensation seeking, and their liking tracked more closely with how often they actually ate the stuff. In other words: she likes it, so she eats it. No livestream required.",
+      "“I put chilli flakes on my cornflakes. I keep a bottle of hot sauce in my handbag next to the plasters,” said Michelle, 43, a dental receptionist from Bolton. “Meanwhile Kevin has one vindaloo a year, at the Christmas do, so he can sweat at Dean from accounts. And who gets called a legend? Not the woman who had the madras on a Tuesday for no reason at all.”",
+      "The same study found men did rate spicy food more highly overall. Michelle is unmoved. “Rating it highly is easy,” she said. “Rating it highly while crying into a lager and asking for the milk is a different hobby. That's not liking curry. That's performance art.”",
+      "Campaigners from Women Who Can Actually Handle It are demanding that waiters be retrained to stop pre-assigning kormas by gender, that every restaurant offer a ‘Quietly Enjoying It’ badge alongside the hottest dish, and that any man who orders the phall purely for the camera be required to finish it in silence."
+    ],
+    "pull_quote": "That's not liking curry. That's performance art."
+  }
+}
