@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-10",
+  "stat_summary": "In a study of 91,929 performances in 14 US marathons in 2011, published in Medicine & Science in Sports & Exercise, men slowed by 15.6% on average in the second half compared with the first, against 11.7% for women. Women had 1.46 times the odds of men of holding their pace (slowing by less than 10%), and only 0.36 times the odds of 'marked slowing' (30% or more). The gap held across all 14 races, every age group and every finishing-time group.",
+  "stat_source_title": "Deaner et al., 'Men Are More Likely than Women to Slow in the Marathon', Medicine & Science in Sports & Exercise, 2015",
+  "stat_source_url": "https://pubmed.ncbi.nlm.nih.gov/24983344/",
+  "male": {
+    "headline": "Glorious for Thirteen Miles: Science Proves Men Slow Down More in the Marathon Because They Dared to Go Fast, and Dave Was Briefly Winning",
+    "standfirst": "A study of almost 92,000 marathon runs confirms that men fade more in the second half, and experts are calling it what it is: the price of ambition.",
+    "image": "images/2026-12-10-male.jpg",
+    "image_caption": "Dave, 41, mile 21, reconsidering the first 20.",
+    "body_paragraphs": [
+      "A study of 91,929 marathon performances has confirmed what every bloke at mile 20 already knows in his calves: men slow down more in the second half of a marathon. The average man runs his second half 15.6 per cent slower than his first, against 11.7 per cent for women, and is nearly three times as likely to slow by 30 per cent or more.",
+      "But nobody slows down from a pace they never attempted. Researchers say the gap may come down to decision-making, and campaigners say that is exactly the point: men are the only ones brave enough to set off at a speed they have never once run in training, purely to see what happens.",
+      "“For thirteen glorious miles I was on for a sub-three,” said Dave, 41, from Basingstoke, whose personal best is 4 hours 52. “I high-fived a child dressed as a banana. I waved at a camera. Then at mile 19 my legs handed in their notice and I finished behind a man carrying a fridge.”",
+      "The same research found the gap held across all 14 races, every age group and every finishing time, meaning British men are not a fluke. They are a movement. Yet the results tables record only the final time, cruelly erasing the first half entirely, as though Dave’s magnificent 1 hour 41 never happened.",
+      "Campaigners from the Men’s Front-Half Foundation are demanding an official medal at the halfway point, and for finishing times to be printed as ‘first half’ only, with the second half quietly treated as a private matter between a man and his hamstrings."
+    ],
+    "pull_quote": "Then at mile 19 my legs handed in their notice and I finished behind a man carrying a fridge."
+  },
+  "female": {
+    "headline": "The Quiet Overtaker: Women Are Far Less Likely to Fall Apart in the Marathon, and Sue Passed 212 Men Pretending to Stretch",
+    "standfirst": "Science has finally confirmed that women run the smarter race, holding their pace while the men around them dissolve into calf stretches and regret.",
+    "image": "images/2026-12-10-female.jpg",
+    "image_caption": "Sue, 52, mile 23, not stopping to ask.",
+    "body_paragraphs": [
+      "A study of almost 92,000 marathon runs has confirmed the sport’s best-kept secret: women run the cleverer race. Women slowed by just 11.7 per cent in the second half, against 15.6 per cent for men, and had 1.46 times the odds of holding their pace all the way to the finish.",
+      "Men, meanwhile, had nearly three times the odds of what researchers politely call ‘marked slowing’ and everyone else calls ‘walking past the Lucozade station with a thousand-yard stare’. The gap held in all 14 races studied, so this is not a bad day. It is a pattern.",
+      "“From mile 20 it’s like a nature documentary,” said Sue, 52, a dinner lady from Stockport. “Lads who shot off at the start like they’d heard the ice-cream van are suddenly all leaning on railings, ‘stretching’. I counted 212 of them. Not one has ever asked me how I pace it. It’s called going at the speed you actually trained at, Kevin.”",
+      "Yet the even-paced runner gets no crowd roar for a sensible 10K split and no gasp from the commentators, who would rather film a man in a rhino costume going off like a rocket and then lying down in Canary Wharf.",
+      "Campaigners are demanding an official ‘Overtaken By’ column on every results sheet, so each man can see exactly who passed him while he was stretching, plus a national awareness week for the phrase “I’m just pacing myself” when he is very clearly not."
+    ],
+    "pull_quote": "It’s called going at the speed you actually trained at, Kevin."
+  }
+}
