@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-11",
+  "stat_summary": "In a 12-day diary study, women reported offering more apologies than men, but also reported committing more offences; both sexes apologised for about 81% of the offences they believed they had committed. A second study found men rated the same offences as less severe than women did, which predicted whether they thought an apology was deserved.",
+  "stat_source_title": "Schumann & Ross (2010), 'Why Women Apologize More Than Men: Gender Differences in Thresholds for Perceiving Offensive Behavior', Psychological Science",
+  "stat_source_url": "https://europepmc.org/article/MED/20855900",
+  "male": {
+    "headline": "Not Rude, Just Unflappable: Science Proves Men Say Sorry Exactly as Often as Women When They've Actually Done Something, and Neil Refuses to Apologise to a Trolley",
+    "standfirst": "Peer-reviewed research has cleared the British male of a lifetime of 'you could at least say sorry', revealing he apologises for 81 per cent of his offences, the same as everyone else, and simply doesn't count brushing a Bag for Life as one.",
+    "image": "images/2026-12-11-male.jpg",
+    "image_caption": "Neil, 48, aisle nine, after a minor trolley contact he does not recognise as an incident.",
+    "body_paragraphs": [
+      "For decades the British man has been branded a gruff, unrepentant brute who barges through life without so much as a mumbled 'soz'. Now science has finally looked at the evidence, and it turns out he was never unrepentant. He was just unbothered.",
+      "In a landmark diary study published in Psychological Science, men and women both apologised for about 81 per cent of the offences they believed they had committed. Men apologised less overall for one reason only: they thought they had committed fewer offences. Researchers found men simply rated the same incidents as less severe. In other words, he isn't refusing to say sorry. He genuinely doesn't think the trolleys touching counts.",
+      "“I said sorry when I reversed into the Volvo. I said sorry when I ate the last Twirl out of the Heroes. I said sorry when I called the dog by my brother's name,” said Neil, 48, a heating engineer from Stockport. “I am not saying sorry to a trolley. The trolleys kissed. The trolleys are fine. Sheila from the Rotary made me apologise in front of the satsumas.”",
+      "Experts note that the same study found men were also less likely to feel they were owed an apology, meaning the average bloke is quietly running a no-fault, no-grudges policy that asks nothing of anyone. He has been stood on at Wembley, elbowed in Greggs and reversed into by a Volvo, and has demanded precisely zero sorries in return.",
+      "Campaigners are now calling for an official National Sorry Threshold, a laminated government chart listing which incidents legally require an apology, starting at 'broke the telly' and ending firmly above 'trolleys briefly touched'. Until then, Britain's most easy-going man will keep apologising for the things that matter, and nodding at everything else."
+    ],
+    "pull_quote": "The trolleys kissed. The trolleys are fine."
+  },
+  "female": {
+    "headline": "Britain's Unpaid Apology Department: Women Notice More Wrongs, Say Sorry for Them, and Are Still Waiting for One From the Man Who Stood on Joanne's Foot in 2019",
+    "standfirst": "Scientists have confirmed women spot more offences than men, which means they are both doing the nation's apologising and being owed a mountain of sorries nobody else has even clocked.",
+    "image": "images/2026-12-11-female.jpg",
+    "image_caption": "Joanne, 45, apology number eleven of the morning, this one to street furniture.",
+    "body_paragraphs": [
+      "Every morning, before most men have found their keys, the British woman has already apologised to a door, a dog, a lamppost and the man who walked into her. Now science has finally explained why: she is the only one in the building who noticed anything happened.",
+      "Research published in Psychological Science found women reported both committing and experiencing more offences than men, and rated the same incidents as more serious. Both sexes said sorry for about 81 per cent of the wrongs they spotted. The difference is that women are spotting them. Men, the study found, rated offences as less severe and were less likely to think anyone deserved an apology at all, which experts say explains a great deal about the washing-up.",
+      "“I said sorry fourteen times before I got to work. Once was to a coat stand,” said Joanne, 45, a dental receptionist from Kettering. “A man stood on my foot in Wilko in 2019 and I apologised to him. He said ‘no worries’. No worries? It was my foot. I am still waiting.”",
+      "Campaigners say this leaves British women running a huge emotional trade deficit: issuing apologies for things nobody else considered a problem, while being owed sorries by people who didn't notice they'd caused one. One estimate scribbled on the back of a Boots receipt puts the national sorry backlog at roughly 'all of them'.",
+      "Activists are demanding a Sorry Rebate Scheme, under which every unreturned apology can be redeemed for a cup of tea made by the offending party, with interest charged per biscuit. Until then, Joanne will carry on keeping the peace across the East Midlands, one apology to a lamppost at a time."
+    ],
+    "pull_quote": "No worries? It was my foot. I am still waiting."
+  }
+}
