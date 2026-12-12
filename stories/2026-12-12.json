@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-12",
+  "stat_summary": "In a peer-reviewed study of 228 Australian university students (103 men, 125 women), men estimated their own IQ at 112.1 on average and women at 103.7, a gap of about 8.5 points. When everyone then sat the Cattell Culture Fair IQ test, men's guesses were on average just 0.35 of a point below their measured scores, while women underestimated theirs by more than six points (6.34). Only the women's gap between guess and score was statistically significant.",
+  "stat_source_title": "Gender Differences in Self-Estimated Intelligence: Exploring the Male Hubris, Female Humility Problem, Reilly, Neumann and Andrews, Frontiers in Psychology (2022)",
+  "stat_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8858829/",
+  "male": {
+    "headline": "Not Arrogant, Just Accurate: Science Proves Men Guess Their Own IQ to Within a Third of a Point, and Kev Would Like the Word 'Hubris' Withdrawn",
+    "standfirst": "For twenty years, any bloke who announced he was “actually quite clever” got the eyes across the Christmas table. Now scientists have checked his working, and he was right all along.",
+    "body_paragraphs": [
+      "Researchers asked 228 university students to guess their own IQ, then sat them down in front of a proper, peer-reviewed, no-phoning-a-friend intelligence test. The men's average guess was 112. Their average error was 0.35 of a point – and in the modest direction. That is closer than most men have ever got to guessing the weight of the cake at the church fete, and they have been trying since 1987.",
+      "Yet psychologists have spent two decades calling the gap between men's and women's estimates the “male hubris” effect, a phrase campaigners say has done lasting damage to men who merely know things: the bloke who says “leave it, I'll have a look” at the boiler, the bloke who says “it's left at the roundabout”, and the bloke who is, on this evidence, statistically entitled to say both.",
+      "“I've told the family I'm a bit of a genius every Christmas since 1994, and every Christmas I get the eyes,” said Kev, 52, a bathroom fitter from Kettering. “Now it's peer-reviewed. I've printed it out and it's going on the fridge, next to the Argos voucher and the picture of the dog.”",
+      "Kev, who has predicted he will fill every wedge of his Trivial Pursuit pie before the King's Speech for the last eleven years running, added that he had “never once been out by more than a third of a point, or a wedge, whichever's bigger”.",
+      "The newly formed Campaign for Male Self-Assessment is demanding that “male hubris” be struck from every psychology textbook and replaced with “male accuracy”, and that each Boxing Day family quiz open with a formal minute's acknowledgement that Dad did say he knew that one. Until then, Britain's quietly correct men will keep saying “trust me” at the pub quiz, knowing that, statistically, you should."
+    ],
+    "pull_quote": "Now it's peer-reviewed. I've printed it out and it's going on the fridge."
+  },
+  "female": {
+    "headline": "Six Points Cleverer Than She Thinks: Women Mark Down Their Own IQ, and Janet Has Been Letting Kev Explain the Thermostat Since 1997",
+    "standfirst": "A peer-reviewed study has found women routinely undersell their brains by more than six IQ points, meaning some of Britain's sharpest minds are currently saying “I'm probably being thick, but…” before solving everything.",
+    "body_paragraphs": [
+      "When researchers asked 228 students to estimate their own IQ, the women's average guess came in at 103.7, a full 8.5 points below the men's. Then everyone sat an actual test. The men turned out to be within a whisker. The women had marked themselves down by more than six points – the only group whose guesses were significantly wrong, and wrong entirely in the direction of being too nice about everyone else.",
+      "Experts say this explains the great British phenomenon of the Preface: the woman who opens every correct answer with “this is probably a stupid question”, then watches a man repeat it two minutes later, louder, and receive a round of applause and a promotion.",
+      "“I do the family tax returns, the Christmas spreadsheet and the seating plan that keeps Uncle Phil away from the gravy boat,” said Janet, 49, a school business manager, also from Kettering. “Then I did the quiz in the paper and put myself down as 'about average'. Kev put 'gifted'. Kev cannot work the oven timer.”",
+      "The researchers linked the gap partly to self-esteem. In Janet's case, this was last seen in Year 8, shortly after a supply teacher told her she “wasn't really a maths person”, some years before she personally balanced the budget for a secondary school of 1,400 children.",
+      "Campaigners are demanding a National Six-Point Top-Up, under which every woman is automatically credited with the missing IQ points at birth, and a moratorium on the phrase “sorry, I might be wrong here” in all meetings until the backlog of women who were right has been fully processed. Until then, the country's most underrated brains will keep quietly getting it right, then apologising for it."
+    ],
+    "pull_quote": "Kev put 'gifted'. Kev cannot work the oven timer."
+  }
+}
