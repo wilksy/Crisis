@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "stat_summary": "In a study of 401 million messages sent over three months by 134,419 Android smartphone users in 183 countries, 7.96% of women's messages contained at least one emoji, against 7.02% of men's, and 43.9% of women used emojis in more than 5% of their messages, compared with 29.2% of men. Women also used a higher share of face emojis (58.17% of their emojis against 56.11% for men), but men were significantly more likely to use heart emojis: hearts made up 19.41% of men's emojis, against 17.62% of women's.",
+  "stat_source_title": "Through a Gender Lens: Learning Usage Patterns of Emojis from Large-Scale Android Users, Chen, Lu, Ai, Li, Mei and Liu, Proceedings of The Web Conference (WWW 2018)",
+  "stat_source_url": "https://arxiv.org/abs/1705.05546",
+  "male": {
+    "headline": "Every One a Love Letter: Men Send Fewer Emojis, but Science Proves More of Them Are Hearts, and Steve Would Like That Noted",
+    "standfirst": "For years the British male has been written off as the man who replies “k”. Now a study of 401 million messages has found that when he does reach for an emoji, it is more likely than hers to be a heart.",
+    "body_paragraphs": [
+      "Researchers who examined 401 million messages from 134,419 smartphone users across 183 countries have uncovered a romantic secret the British bloke has been carrying, unthanked, since roughly 2015. Men may put emojis in fewer of their texts, but hearts make up 19.41 per cent of the emojis they do send, against just 17.62 per cent for women.",
+      "In plain terms: a man's emoji is rarer, but it is more likely to mean it. Where she scatters little yellow faces across a message like confetti at a registry office, he waits, chooses his moment, and deploys a single red heart with the precision of a bomb-disposal expert who also loves you very much.",
+      "“I send our Debbie one red heart a fortnight, usually after she's told me the dinner's in the oven,” said Steve, 54, a scaffolder from Doncaster. “That's not laziness. That's rationing. You don't hand out medals every day, or they stop meaning anything.”",
+      "Steve, who has never once used the aubergine and regards the “thinking face” as “a bit much”, added that he had been in the family WhatsApp group for six years and been described as “a man of few words” at least forty times, “mostly by people using nine emojis to say it”.",
+      "The newly formed Campaign for Emotional Exchange Rates is demanding that every male heart emoji be legally valued at no less than eleven of her crying-laughing faces, and that Royal Mail issue a commemorative stamp for Britain's Quiet Romantics. Until then, the nation's men will carry on texting “on way”, followed, once a fortnight, by everything they have ever felt."
+    ],
+    "pull_quote": "That's not laziness. That's rationing."
+  },
+  "female": {
+    "headline": "Death by Full Stop: Women Put Emojis in More of Their Texts, Because Somebody Has to Stop “OK.” Starting a War",
+    "standfirst": "A vast study of the world's text messages has found women decorating far more of them with emojis, and experts say it is not frivolity. It is diplomacy, carried out unpaid, one smiley face at a time.",
+    "body_paragraphs": [
+      "A study of 401 million messages has confirmed what every woman running a family WhatsApp group already knew. Some 43.9 per cent of women use emojis in more than one in twenty of their messages, against just 29.2 per cent of men – and women lean harder on the little faces that tell the recipient, crucially, what tone they are supposed to read it in.",
+      "Without that work, campaigners warn, Britain's group chats would collapse into anarchy within the hour. A plain “Fine.” can end a marriage. “Fine 😂” can save Christmas. Women, the figures suggest, are quietly doing the nation's tonal admin, softening every “can you bring the trifle” so that nobody's Auntie Pat takes it as a declaration of hostilities.",
+      "“I put a smiley on everything, even the message telling the window cleaner he's missed a pane,” said Lorraine, 46, a dental receptionist, also from Doncaster. “Steve sends ‘k’ and a picture of a pothole. Then he wonders why his sister thinks he's furious with her. He's not furious. He's just never once in his life added a face.”",
+      "The researchers found that the crying-laughing face alone made up 22.1 per cent of women's emoji use, against 18.9 per cent of men's – a figure Lorraine describes as “basically my entire contribution to keeping this family on speaking terms”.",
+      "Campaigners are demanding that emoji labour be counted towards GDP, and that any man replying to a 200-word message with a thumbs-up be required by law to supply at least one facial expression. Until then, Britain's women will keep smoothing over the nation's texts, one carefully chosen face at a time."
+    ],
+    "pull_quote": "A plain “Fine.” can end a marriage. “Fine 😂” can save Christmas."
+  }
+}
