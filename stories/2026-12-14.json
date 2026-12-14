@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-14",
+  "stat_summary": "In a 2016 Queen Mary University of London study of Tinder, the median opening message sent by men was 12 characters long, compared with 122 for women, and a quarter of men's messages were under 6 characters. Men also messaged faster: 63% of their messages were sent within 5 minutes of a match, against 18% for women, with a median delay of 2 minutes for men and 38 minutes for women.",
+  "stat_source_title": "Tyson, Perta, Haddadi and Seto, ‘A First Look at User Activity on Tinder’, Queen Mary University of London (arXiv, 2016)",
+  "stat_source_url": "https://arxiv.org/abs/1607.01952",
+  "male": {
+    "headline": "Two Minutes Flat: Science Proves Men Answer a Match Nineteen Times Faster Than Women, and Dean Would Like Credit for Getting Straight to the Point",
+    "standfirst": "While Britain obsesses over a few missing characters, the nation's most decisive romantics are replying before the kettle's boiled, and receiving nothing but silence and a read receipt.",
+    "image": "images/2026-12-14-male.jpg",
+    "image_caption": "Dean, 29, a sausage roll in, nine characters out.",
+    "body_paragraphs": [
+      "A landmark university study has exposed a scandal of efficiency that Britain's romance industry would rather you didn't hear about. When men match on Tinder, they get in touch within a median of just two minutes. Women take 38. Men are, in other words, nineteen times quicker off the mark, and they are being mocked for it.",
+      "Critics point to the length of men's opening messages, a median of 12 characters, as though brevity were a crime. But experts in the Basildon area say a 12-character opener is not lazy; it is lean. It leaves no room for misunderstanding, wastes none of her time and can be typed with one thumb while holding a sausage roll.",
+      "“I sent ‘hiya you ok x’ before I'd even started the van,” said Dean, 29, a heating engineer from Basildon. “That's eleven characters including the space and the kiss. I've done boiler quotes longer than that and nobody called them warm.”",
+      "The same study found that 63 per cent of men's messages land within five minutes of a match, compared with 18 per cent of women's. Campaigners say this makes men Britain's unofficial romantic emergency service, first on the scene, every time, often still in the Greggs car park.",
+      "The Prompt Gentlemen's League is now demanding a national “Replied Quick” badge, displayed next to every male profile, and a formal ban on the phrase “bit dry, isn't it?”. Until then, Dean will keep sending “hiya” into the void, and waiting the statutory 38 minutes for the void to reply."
+    ],
+    "pull_quote": "I've done boiler quotes longer than that and nobody called them warm."
+  },
+  "female": {
+    "headline": "Ten Times the Effort: Women Write 122 Characters for Every 12 a Man Sends, and Priya Has Been Single-Handedly Keeping Britain's Small Talk Alive Since “hey”",
+    "standfirst": "A university study has finally put a number on the country's hidden conversational workforce, and it is mostly women, on the sofa, drafting.",
+    "image": "images/2026-12-14-female.jpg",
+    "image_caption": "Priya, 31, paragraph three, tea stone cold.",
+    "body_paragraphs": [
+      "Britain's dating apps are being propped up by an unpaid army of women doing ten times the typing. A study of Tinder found women's opening messages run to a median of 122 characters, while men's stop at 12. A quarter of men's messages are under six characters, which is not a conversation so much as a cough.",
+      "Women, the figures show, are slower to send, a median of 38 minutes against two for men. Researchers suggest many women wait to receive a message first. Campaigners suggest the rest are busy reading the man's profile, noticing the fish, thinking of a question about the fish, and phrasing it so it doesn't sound like an interrogation about the fish.",
+      "“He sent ‘hey’. Three letters. I sent back a paragraph about his dog, his holiday in Crete and whether that was his sister or his ex in photo four,” said Priya, 31, from Leicester. “Forty minutes, that took me. He replied ‘haha yeah’. I've had more back from a parking meter.”",
+      "Experts say the 122-character message is the load-bearing wall of modern romance. Without it, the average match would collapse at “hey” and “hi” and simply lie there, like two people waving at each other across a car park until one of them leaves.",
+      "The Women's Conversational Labour Front is demanding that any opener under six characters be returned to sender with a note reading “try again, love”, and that the phrase “you go first” be recognised as a form of emotional outsourcing. Priya is currently drafting her response to “wyd”. She is on paragraph three."
+    ],
+    "pull_quote": "He replied ‘haha yeah’. I've had more back from a parking meter."
+  }
+}
