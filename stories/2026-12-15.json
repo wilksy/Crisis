@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-15",
+  "stat_summary": "In an Ipsos MORI survey of 2,072 people in Great Britain (October 2007), women bought Christmas presents for 14.7 people on average, compared with 10.7 for men, and spent £738 on presents in total against £588 for men. Because men bought for fewer people, they spent about £5 more on each gift (roughly £55 against £50).",
+  "stat_source_title": "Mrs Santa Lives Up North!, Ipsos MORI Capibus Omnibus, December 2007",
+  "stat_source_url": "https://www.ipsos.com/en-uk/mrs-santa-lives-north",
+  "male": {
+    "headline": "Fewer Presents, Bigger Hearts: Science Proves Men Spend a Fiver More on Every Gift, and Darren Would Like His Single Perfect Box Treated With Respect",
+    "standfirst": "Polling confirms that while women scatter presents across half the postcode, the British man concentrates his firepower on the people who actually matter, and gets called a Scrooge for his trouble.",
+    "image": "images/2026-12-15-male.jpg",
+    "image_caption": "Darren, 52, Stockport, with the one that counts.",
+    "body_paragraphs": [
+      "It is the injustice that dare not speak its name this festive season. Polling by Ipsos MORI has revealed that the average British man spends about a fiver more on every Christmas present he buys than the average woman, roughly £55 a gift against £50, yet every December he is branded a tight-fisted Scrooge.",
+      "The reason, experts say, is simple: precision. Men buy for 10.7 people a year, women for 14.7, meaning the British male refuses to dilute his budget on the outer fringes of the Christmas card list. No scented candle for the dog walker. No emergency Toblerone for a cousin's new boyfriend. Just fewer, better, properly considered gifts for the people who really count.",
+      "“I bought one present for the wife and I put my whole heart into it,” said Darren, 52, from Stockport, who spent a full lunch hour in a department store on Saturday. “She said, ‘Is that it?’ Is that it? That's eleven per cent more value per unit, Michelle. I did the maths on a napkin.”",
+      "Critics point to the £150 gap in total spending, but supporters insist this misses the point entirely. “It's quality over quantity,” said one man in a Stockport car park, holding a single gift bag aloft like a trophy. “I'm not running a raffle.”",
+      "Campaigners are now demanding a Per-Gift Spending League Table to be read out during the King's Speech, and a ban on the phrase “and what did you get for your mother?” until at least Boxing Day."
+    ],
+    "pull_quote": "That's eleven per cent more value per unit, Michelle. I did the maths on a napkin."
+  },
+  "female": {
+    "headline": "Four Extra People and £150 Gone: Women Buy Presents for Half the Street, and Lorraine Has Just Realised She Got the Bin Men Something but Nobody Got Her Anything",
+    "standfirst": "New polling exposes Britain's hidden Christmas workforce: the women quietly buying, wrapping and labelling gifts for teachers, neighbours and his side of the family while he congratulates himself on one box.",
+    "image": "images/2026-12-15-female.jpg",
+    "image_caption": "Lorraine, 49, Wolverhampton, gift 11 of 15, sellotape running low.",
+    "body_paragraphs": [
+      "It is the nation's most underappreciated logistics operation, and it runs on sellotape, guilt and a list that has been on the fridge since August. Ipsos MORI polling has found that British women buy Christmas presents for 14.7 people on average, four more than men, and spend £738 on them, a whopping £150 more than the average man.",
+      "Who are these extra four people? Researchers, and every woman in the country, can name them: the children's teachers, the neighbour who took in the parcel, the bin men, and his mother, who “doesn't want anything really”, which will cost thirty-five quid and a trip to three garden centres.",
+      "“I've done the teachers, the dinner lady, the lollipop man and his sister's new baby,” said Lorraine, 49, from Wolverhampton, surrounded at 11pm by a fortress of wrapped boxes. “He bought one present and wants a medal. I've bought fifteen and I'm still being asked where the Christmas Eve sellotape is. The Christmas Eve sellotape is in my soul, Gary.”",
+      "Experts note that men's slightly higher spend per gift is easily explained: it is much simpler to buy one nice thing than to find fourteen thoughtful, budget-appropriate, non-duplicated, correctly-sized nice things, labelled and posted second class before the last posting date.",
+      "Campaigners are demanding that every gift tag in Britain carry the line “From all of us (organised by Mum)”, and that any man who signs a card he did not buy be required to write the address on the envelope himself."
+    ],
+    "pull_quote": "The Christmas Eve sellotape is in my soul, Gary."
+  }
+}
