@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-16",
+  "stat_summary": "In a Finnish study of 3,094 people, published in Building and Environment in 2007, women were less satisfied with room temperatures than men, preferred warmer rooms, and felt both uncomfortably cold and uncomfortably hot more often. Yet in homes where people wanted different temperatures, 51% of respondents said a man was the more active thermostat user, against 35% who said it was a woman.",
+  "stat_source_title": "Karjalainen, S. (2007), 'Gender differences in thermal comfort and use of thermostats in everyday thermal environments', Building and Environment 42(4), VTT Technical Research Centre of Finland",
+  "stat_source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0360132306000242",
+  "male": {
+    "headline": "Half a Degree at a Time: Science Proves Men Are the Main Thermostat Operator in 51 Per Cent of Disputed Homes, and Kevin Would Like Someone to Acknowledge the Pressure",
+    "standfirst": "A major study has finally exposed Britain's most thankless winter job: standing in a cold hallway at 10pm, squinting at a beige dial, trying to please a household that is too hot and too cold at the same time.",
+    "image": "images/2026-12-16-male.jpg",
+    "image_caption": "Kevin, 53, going from 19 to 19 and a bit. Do not speak to him.",
+    "body_paragraphs": [
+      "Scientists have at last confirmed what every man who has ever stood in a hallway in his socks already knew. In homes where people disagree about the temperature, 51 per cent of people say a man is the one actively working the thermostat, against just 35 per cent who say it is a woman.",
+      "And what a job it is. The same research found women are more likely to feel uncomfortably cold and more likely to feel uncomfortably hot, which means the nation's dial-keepers are being asked to hit a target that moves twice in a single episode of Strictly.",
+      "“I go up half a degree, she's boiling. I go down half a degree, she's in the hat,” said Kevin, 53, from Kettering, who has operated the same hallway thermostat since 1998. “I'm not a husband any more. I'm a bomb disposal expert with a gas bill.”",
+      "Experts point out that operating a thermostat in a British semi in December is a role requiring the patience of a hostage negotiator, the precision of a surgeon and a working knowledge of what the boiler does when you turn it past 21. Yet there is no training, no lanyard and no thanks, only the cry of “What have you done to it?” drifting up from the living room.",
+      "Campaigners are now demanding a national Thermostat Operatives' Day, a fold-down hallway seat in every new-build so the duty officer can monitor the situation in comfort, and official recognition that “it'll warm up in a minute” is a technical assessment, not an excuse."
+    ],
+    "pull_quote": "I'm not a husband any more. I'm a bomb disposal expert with a gas bill."
+  },
+  "female": {
+    "headline": "Three Cardigans and No Clearance: Women Are Colder and Less Comfortable at Home, Yet Men Work the Thermostat in 51 Per Cent of Disputed Homes, and Sharon Is Typing This in Gloves",
+    "standfirst": "Official research reveals that the people most likely to be shivering on the sofa are the least likely to be in charge of the dial, and that the hot water bottle has quietly become a full-time member of the household.",
+    "image": "images/2026-12-16-female.jpg",
+    "image_caption": "Sharon, 48, inside the house, layer four of five.",
+    "body_paragraphs": [
+      "A landmark study has exposed the climate injustice taking place in living rooms across Britain. Women are less satisfied with room temperatures than men, prefer warmer rooms and feel uncomfortably cold more often. Yet in homes where the couple disagree, 51 per cent of people say a man is the more active thermostat user, compared with just 35 per cent who say a woman is.",
+      "In other words, the person who is coldest is, in most rows about it, not the person turning the dial. Researchers call this a difference in thermostat use. Women call it “living in someone else's weather”.",
+      "“I've got a hot water bottle down the front, a fleece, a cardigan and his dressing gown on top, and he's walking round in a polo shirt saying it's ‘perfectly mild’,” said Sharon, 48, from Stockport. “I touched the dial once in 2019. He came downstairs like the smoke alarm had gone off.”",
+      "Critics will note the study found women also feel uncomfortably hot more often. Sharon's response is that this proves her point: the house is wrong in both directions, and she still is not allowed near the controls. “If I'm too cold and too hot, the system is clearly failing,” she said. “And I know who's running the system.”",
+      "Campaigners are calling for a Thermostat Joint Custody Act, a second dial fitted at sofa height, and a legal ban on the phrase “put a jumper on” after any woman has already put on three."
+    ],
+    "pull_quote": "I touched the dial once in 2019. He came downstairs like the smoke alarm had gone off."
+  }
+}
