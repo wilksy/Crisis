@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-17",
+  "stat_summary": "In a University of Rhode Island laboratory study of 60 college students, published in Appetite in 2013, men ate faster than women in every eating-rate category at every meal, averaging 80.6 calories a minute against 52.0 for women – about 55% faster. The researchers reported that men who described themselves as slow eaters ate at about the same rate as women who described themselves as fast eaters. The lead researcher suggested fast eating may be linked to greater energy needs.",
+  "stat_source_title": "Petty et al. (2013), 'Self-reported eating rate aligns with laboratory measured eating rate but not with free-living meals', Appetite 63, University of Rhode Island Energy Balance Laboratory",
+  "stat_source_url": "https://pubmed.ncbi.nlm.nih.gov/23266516/",
+  "male": {
+    "headline": "Bigger Engine, Faster Pit Stop: Science Proves Men Refuel at 80 Calories a Minute Because They Need More Fuel, and Craig Would Like to Stop Being Called a Gannet",
+    "standfirst": "Researchers have finally explained the man who has finished his Christmas dinner before the gravy has reached the far end of the table, and it turns out he is not greedy, he is simply a high-performance vehicle on a tight schedule.",
+    "image": "images/2026-12-17-male.jpg",
+    "image_caption": "Craig, 44, finished, and waiting for everyone else to catch up.",
+    "body_paragraphs": [
+      "Laboratory research has confirmed what every man sitting in front of an empty plate on Christmas Day has always known. Men eat at an average of 80.6 calories a minute, against 52.0 for women, and the scientist in charge has a theory as to why: fast eating may be linked to greater energy needs. In other words, it is not greed. It is refuelling.",
+      "The numbers are stark. At those rates, a 1,000-calorie Christmas dinner is gone in about twelve and a half minutes for the average man, and takes the average woman more than nineteen. That is nearly seven minutes in which a grown man must sit with his knife and fork together while relatives look at him as if he has committed a crime against the sprouts.",
+      "“It's a bigger tank. You don't call a lorry greedy at the services,” said Craig, 44, from Doncaster, who completed last year's turkey dinner before his mother-in-law had finished saying grace. “I need the fuel. I've got the washing-up, the tree lights and the box from the new telly to get rid of. I'm not wolfing. I'm being efficient on behalf of the household.”",
+      "Worse still, the researchers found that men who describe themselves as slow eaters eat at about the same rate as women who call themselves fast. This means even Britain's most dainty, napkin-folding man is, by the stopwatch, still being told to “slow down, it's not a race” by a woman who considers herself a speed demon.",
+      "Campaigners are now calling for an official Second Helpings Lane at every family table, a ban on the phrase “did you even taste that?” and a small medal, or at least a mince pie, for any man who has spent Boxing Day being blamed for the last roast potato when science says he was simply running on a larger engine."
+    ],
+    "pull_quote": "It's a bigger tank. You don't call a lorry greedy at the services."
+  },
+  "female": {
+    "headline": "Savouring Under Siege: Women Eat at a Civilised 52 Calories a Minute and Actually Taste the Dinner They Cooked, and Debbie Has Had to Defend Her Pigs in Blankets With a Fork",
+    "standfirst": "Research shows women eat at a calm, sensible pace, which means that on Christmas Day the person who spent four hours on the roast is the last one still eating it, surrounded by empty plates and circling men.",
+    "image": "images/2026-12-17-female.jpg",
+    "image_caption": "Debbie, 51, on her second roast potato. He is on his third offer of help.",
+    "body_paragraphs": [
+      "Scientists have proved that women eat like adults. In a University of Rhode Island laboratory, women ate at an average of 52.0 calories a minute against 80.6 for men, and that unhurried pace matters: wider research shows slower eating is linked to eating less without feeling any hungrier afterwards. Women, it seems, have quietly worked out the secret to enjoying a meal. They eat it.",
+      "Yet across Britain this Christmas, that civilised pace will be punished. At those rates, the average man is through a 1,000-calorie Christmas dinner in about twelve and a half minutes, while the average woman takes more than nineteen. That leaves nearly seven minutes in which she sits alone with the last of the food, under the gaze of a man with an empty plate who has suddenly become very interested in whether she is “going to finish those”.",
+      "“I was up at six doing the bird. I did the stuffing from scratch. I sat down last, and by my second roast potato Gary had already done a full lap of the table and was hovering at my elbow with his fork out like a heron,” said Debbie, 51, from Stockport. “I'm not slow. I'm tasting it. Some of us didn't just pour it down like petrol.”",
+      "The research also found that women who think of themselves as fast eaters eat at about the same rate as men who think they are slow, meaning that even a woman in a tearing hurry is still, by male standards, practically at a picnic. Experts suggest this explains why so many women report reaching the Christmas pudding at the precise moment everyone else has gone to lie down in front of the Bond film.",
+      "Campaigners are now demanding a legally protected Plate Exclusion Zone of at least 30 centimetres, a rule that nobody may ask “are you having that?” until the cook has put her knife and fork down, and a national guarantee that the last pig in blanket belongs to whoever made them."
+    ],
+    "pull_quote": "I'm not slow. I'm tasting it. Some of us didn't just pour it down like petrol."
+  }
+}
