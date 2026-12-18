@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-18",
+  "stat_summary": "A PLOS ONE study by researchers at Seattle Pacific University and the University of Washington found that men walk faster alone than women (1.53 m/s versus 1.44 m/s), but slow down by 6.3 per cent to match their romantic partner's pace – and by 7.0 per cent when holding hands – while women's speed changes by less than 1 per cent. With male friends, men speed up to 1.60 m/s, whereas women with female friends stroll at 1.39 m/s.",
+  "stat_source_title": "PLOS ONE, Energetic Consequences of Human Sociality: Walking Speed Choices among Friendly Dyads (Wagnild & Wall-Scheffler, 2013)",
+  "stat_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3806777/",
+  "male": {
+    "headline": "Stuck in Second Gear: Men Slash Their Walking Speed by 7 Per Cent to Hold Their Partner's Hand While Their Ankles Cry Out for Mercy",
+    "standfirst": "Peer-reviewed research has finally exposed the quiet biomechanical sacrifice made by millions of British men on every Saturday trip to the garden centre.",
+    "image": "images/2026-12-18-male.jpg",
+    "image_caption": "Barry, 49, throttled down to 1.43 metres a second outside the seasonal cushions.",
+    "body_paragraphs": [
+      "For decades, British men have been quietly riding the clutch down the high street, burning extra metabolic fuel just to stay level with a partner who has spotted a nice ceramic owl. Now, peer-reviewed research in PLOS ONE has put an official figure on the ordeal: left to themselves, men naturally cruise at 1.53 metres a second, compared with 1.44 for women – and hit a brisk 1.60 when striding alongside a male mate.",
+      "Yet the moment a man walks beside his romantic partner, he drops his pace by 6.3 per cent to match her stride. Add hand-holding and he brakes by a full 7.0 per cent, down to 1.43 metres a second, while her speed changes by less than 1 per cent. Because every human body has an energy-saving “optimal” pace, the researchers note that it is the man who shoulders the extra caloric burden of shuffling out of gear.",
+      "“When I go to B&Q with Pete we're in, out, and back at the car with two bags of compost in nine minutes flat,” said Barry, 49, from Stockport. “With Joanne on a Saturday morning, I'm doing a sort of stiff-legged penguin shuffle past the scented candles. My calves are screaming, I'm sweating through my gilet, and she still says I'm rushing her.”",
+      "Worse still, the study found that when men walk with a female friend rather than a partner, both sides meet in the middle – proving that Britain's boyfriends and husbands are absorbing the entire 7 per cent speed penalty purely out of love and a desire not to start an argument by the cheese counter.",
+      "Campaigners are calling for a High Street Fast Lane, NHS-funded calf physio for men who survived the John Lewis homewares floor, and a formal apology to every bloke ever told to “slow down, we're not in the army”. Until then, Britain's throttled-back thoroughbreds will keep ambling on, one agonising half-step at a time."
+    ],
+    "pull_quote": "My calves are screaming, I'm sweating through my gilet, and she still says I'm rushing her."
+  },
+  "female": {
+    "headline": "Stop Marching Like You're Late for a Ferry: Women Walk at Their Optimal Pace While Men Turn a Trip to M&S Into a Route March",
+    "standfirst": "New analysis of walking-speed research shows men are perfectly capable of strolling like civilised adults – they simply choose to sprint ten yards ahead whenever nobody is holding their hand.",
+    "image": "images/2026-12-18-female.jpg",
+    "image_caption": "Joanne, 43, maintaining a sensible 1.44 metres a second while her partner disappears towards the car park.",
+    "body_paragraphs": [
+      "Every woman in Britain knows the lonely view of the back of a man's fleece disappearing round the corner of a retail park. Now a PLOS ONE study has confirmed what women have long suspected: women are not “dawdling” at 1.44 metres a second – they are travelling at their biologically optimal, energy-efficient cruising speed, which changes by less than 1 per cent whoever they are with.",
+      "Men, by contrast, tear about at 1.53 metres a second alone and ratchet up to a faintly unhinged 1.60 metres a second the instant they are paired with a male friend, turning a casual walk to the pub into an unannounced 10K qualifier. Women walking with a female friend drop to a humane 1.39 metres a second – a pace at which it is actually possible to finish a sentence without a stitch.",
+      "“He walks to the station like he's trying to catch the last helicopter out of Swindon,” said Joanne, 43, also from Stockport. “I'm three paces behind carrying the tote bag, shouting anecdotes at his shoulder blades. Then the second he holds my hand he suddenly remembers how to walk at 1.43 metres a second – which proves he could have done it all along.”",
+      "The researchers found that men only make a significant pace adjustment for a romantic partner, dropping by 6.3 per cent beside her and 7.0 per cent when holding hands, yet still somehow expecting a medal for briefly behaving like a normal pedestrian rather than a greyhound that has seen a crisp packet.",
+      "Campaigners are demanding a Pedestrian Pacing Charter, mandatory speed limiters on men entering a National Trust car park, and an end to the phrase “keep up, we'll lose the light” at 11.15am. Until then, Britain's women will continue walking at the speed nature intended – and arriving with their breath intact."
+    ],
+    "pull_quote": "He walks to the station like he's trying to catch the last helicopter out of Swindon."
+  }
+}
