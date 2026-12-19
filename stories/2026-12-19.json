@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-19",
+  "stat_summary": "According to a March 2025 YouGov survey of British adults, 66% of women have read or listened to a book in the past year (and 27% read every day), compared with 53% of men (13% daily). Among readers, 63% of women mostly or only read fiction versus 46% of men. Meanwhile, 47% of men bought a new book for themselves in the past year (close to women's 53%), whereas women were nearly twice as likely to borrow from family or friends (37% vs 19%) or a library (24% vs 13%) and more likely to buy second-hand (46% vs 32%).",
+  "stat_source_title": "YouGov: 40% of Britons haven't read a single book in the last 12 months (2025)",
+  "stat_source_url": "https://yougov.co.uk/entertainment/articles/51730-40-of-britons-havent-read-a-single-book-in-the-last-12-months",
+  "male": {
+    "headline": "Full Price and Fact-Checked: Men Bankroll Britain's Bookshops With Heavy Non-Fiction, and Trevor Is Still on Page 64 of the Bismarck",
+    "standfirst": "New polling reveals men buy nearly as many brand-new books as women while eschewing library freebies and made-up romance, yet still get branded illiterate for taking their time over a proper hardback.",
+    "image": "images/2026-12-19-male.jpg",
+    "image_caption": "Trevor, 52, bravely entering his fourth month on chapter three.",
+    "body_paragraphs": [
+      "New YouGov polling has blown open the great British reading myth. Yes, only 53 per cent of men read or listened to a book in the past year against 66 per cent of women, and just 13 per cent read every day compared with 27 per cent of women. Look one column to the right, however, and a far nobler picture emerges: 47 per cent of men shelled out full retail price for a brand-new book, nearly matching women's 53 per cent, without once darkening the door of a free library.",
+      "While women are almost twice as likely to borrow from libraries (24 per cent against 13 per cent) or swap paperbacks with friends and family (37 per cent against 19 per cent), Britain's men are quietly propping up the high street at £25 a pop. Worse, they are doing the heavy intellectual lifting: just 46 per cent of male readers stick mostly or only to fiction, compared with 63 per cent of women.",
+      "“She's ripped through four murder mysteries since Tuesday, and I'm still on chapter three of a 900-page history of the Battle of Jutland,” said Trevor, 52, from Chelmsford. “Half of it is maps of coal bunkers. You can't skim-read a dreadnought, Linda.”",
+      "Literary defenders point out that breezing through a 280-page holiday thriller borrowed from your sister is not remotely comparable to grinding through a hardback biography of a 1970s Leeds United full-back that weighs the same as a paving slab. Men are not reading less; they are simply absorbing denser facts at a responsible pace, often in twenty-minute shifts before nodding off with their glasses still on.",
+      "Campaigners are now demanding a Hardback Difficulty Multiplier so one 800-page Second World War monograph counts as six airport novels, alongside a formal thank-you plaque from Waterstones. Until then, Britain's full-price fact-readers will soldier on, one footnoted chapter a month."
+    ],
+    "pull_quote": "Half of it is maps of coal bunkers. You can't skim-read a dreadnought, Linda."
+  },
+  "female": {
+    "headline": "Keeping the Libraries Open Single-Handedly: Women Read Every Day at Twice the Male Rate While His Hardback Gathers Dust",
+    "standfirst": "New YouGov figures confirm British women are carrying the nation's literacy, public libraries and charity bookshops on their backs, while men treat buying one shiny hardback a year as a personality.",
+    "image": "images/2026-12-19-female.jpg",
+    "image_caption": "Linda, 49, book nineteen of the year and counting.",
+    "body_paragraphs": [
+      "New YouGov figures have confirmed what every local librarian already knew: without British women, the nation's bookshops, charity shelves and public libraries would have been converted into vape shops by now. Two-thirds of women (66 per cent) read or listened to a book in the past year, compared with just 53 per cent of men, and women are more than twice as likely to read every single day (27 per cent against 13 per cent).",
+      "Nor are women hoarding their books like decorative bricks. They are nearly twice as likely as men to borrow from family and friends (37 per cent versus 19 per cent) and almost twice as likely to use a public library (24 per cent versus 13 per cent), as well as buying far more second-hand copies (46 per cent against 32 per cent). In short, women are running a thriving, sustainable national reading network.",
+      "“He bought a £25 hardback about submarines in March, put a train ticket in page twelve, and hasn't moved it since Easter,” said Linda, 49, also from Chelmsford. “Meanwhile I've read nineteen novels, kept the Oxfam on the High Street solvent, and still get told fiction doesn't count.”",
+      "Indeed, the poll shows 63 per cent of female readers favour fiction compared with 46 per cent of men — a figure certain men immediately wave around as though reading three pages of a Winston Churchill biography on the loo makes them an Oxford don. That 47 per cent of men still managed to buy a brand-new book last year suggests a vast national stockpile of pristine, unopened hardbacks currently doubling as coasters.",
+      "Campaigners are calling for a Bedside Table Dust Tax on any hardback left on the same page for more than 90 days, with the proceeds ring-fenced for local libraries. Until then, Britain's daily readers will keep turning pages, swapping paperbacks, and quietly carrying the culture."
+    ],
+    "pull_quote": "He bought a £25 hardback about submarines in March, put a train ticket in page twelve, and hasn't moved it since Easter."
+  }
+}
