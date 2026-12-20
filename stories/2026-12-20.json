@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-20",
+  "stat_summary": "According to the YouGov Sleep Study (2022), 50% of women in Britain say they always or often remember their dreams, compared with 39% of men. Women are also more likely than men to believe dreams have meaning (51% vs 36%) and to say a dream about someone or something has changed the way they felt about them (41% vs 29%).",
+  "stat_source_title": "YouGov: The YouGov Sleep Study: Part Five - On dreaming (2022)",
+  "stat_source_url": "https://yougov.com/en-gb/articles/42948-yougov-sleep-study-part-five-dreaming",
+  "male": {
+    "headline": "Convicted in His Sleep: 41 Per Cent of Women Let a Dream Change How They Feel, and Men Are Waking Up Already in the Doghouse",
+    "standfirst": "New YouGov figures confirm that men keep a sensible firewall between bedtime and reality, while millions are still being handed cold toast for offences committed by a fictional version of themselves at 3am.",
+    "image": "images/2026-12-20-male.jpg",
+    "image_caption": "Nigel, 48, over his Sunday toast, awaiting sentencing for events in a dream he did not attend.",
+    "body_paragraphs": [
+      "New YouGov figures have confirmed what every bloke who has ever woken up to an inexplicable silence already suspected: Britain's men are being tried, convicted and sentenced by an overnight tribunal with no right of appeal. According to the YouGov Sleep Study, 41 per cent of women say a dream has changed how they feel about someone, compared with just 29 per cent of men, while 51 per cent of women believe dreams have meaning against 36 per cent of men.",
+      "Men, by contrast, treat sleep as sleep. Only 39 per cent always or often remember their dreams, compared with half of women, preferring to switch off cleanly at 10.30pm and wake up without a dossier of surreal accusations. Yet that healthy grip on reality offers no protection once the kettle goes on.",
+      "“She didn't speak to me until Tuesday because Dream Me sold her Vauxhall Corsa to a man in a poncho and refused to buy her a Magnum,” said Nigel, 48, from Basingstoke. “I was in bed next to her the entire time. I don't even own a poncho.”",
+      "Among 16-to-24-year-olds, the gap is wider still, with 60 per cent of young women believing dreams carry meaning versus just 29 per cent of young men. Campaigners are now demanding a Subconscious Evidence Act banning sleep-based prosecutions before midday, plus an official Alibi Register where blokes can log that they were definitely snoring in Basingstoke and not eloping with a pilates instructor.",
+      "Until Parliament acts, millions of innocent men will continue shuffling downstairs in their slippers, apologising for things they did in a dream they weren't even invited to."
+    ],
+    "pull_quote": "She didn't speak to me until Tuesday because Dream Me sold her Vauxhall Corsa to a man in a poncho."
+  },
+  "female": {
+    "headline": "Doing the Emotional Night Shift: Half of Women Remember Their Dreams While Men Switch Off Like a Microwave at 10pm",
+    "standfirst": "The YouGov Sleep Study reveals women are still processing the household's unfinished business at 3am, while Britain's men clock off into a dreamless void and call it emotional maturity.",
+    "image": "images/2026-12-20-female.jpg",
+    "image_caption": "Alison, 43, over her morning mug of tea, still unpacking act three of last night's dream.",
+    "body_paragraphs": [
+      "Official polling has finally exposed Britain's most overlooked unpaid overtime: the midnight shift. According to the YouGov Sleep Study, 50 per cent of women always or often remember their dreams, compared with just 39 per cent of men, and 51 per cent believe dreams carry meaning against 36 per cent of men.",
+      "Far from being whimsical nonsense, sleep researchers have long noted that dreaming is the brain sorting through real anxieties, unresolved tensions and the mental load of the day. That 41 per cent of women say a dream has changed how they feel about someone – compared with 29 per cent of men – suggests women are at least paying attention when their own subconscious waves a red flag.",
+      "“I spend eight hours in a vivid four-act thriller about forgetting my GCSE French, losing the car at Bluewater and realising he still hasn't fixed the porch light,” said Alison, 43, from Cheltenham. “I ask him what he dreamed about and he says, ‘Nothing, just dark.’ How is he walking around with an empty screen saver?”",
+      "Campaigners are calling for a Nocturnal Mental Load Allowance and mandatory Dream Debriefing Training for men who respond to a carefully analysed symbol with ‘maybe you ate cheese’. They also want a formal ban on the phrase ‘well, it wasn't actually me’ when Dream Him behaved with suspiciously familiar apathy.",
+      "Until men start pulling their weight in the REM cycle, Britain's women will keep doing all the emotional processing overnight, only to be told over breakfast that it doesn't count because they were asleep."
+    ],
+    "pull_quote": "I ask him what he dreamed about and he says, ‘Nothing, just dark.’ How is he walking around with an empty screen saver?"
+  }
+}
