@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-21",
+  "stat_summary": "A YouGov survey of British adults found that if proof of alien life emerges, 39% of men want to reach out and make contact compared with just 24% of women, while 40% of women favour keeping a low profile. Men are also more than twice as likely to say they have personally seen a UFO (10% versus 4%).",
+  "stat_source_title": "YouGov — Half of Britons think aliens exist, and 7% claim to have seen a UFO (2021)",
+  "stat_source_url": "https://yougov.co.uk/politics/articles/36619-half-britons-think-aliens-exist-and-7-claim-have-s",
+  "male": {
+    "headline": "Britain's Unpaid Space Diplomats: 39 Per Cent of Men Want to Welcome Aliens While Everyone Else Hides Behind the Net Curtains",
+    "standfirst": "New polling confirms that when extra-terrestrials finally turn up over the M4, it will be left to British blokes to put the kettle on and wave them in.",
+    "image": "images/2026-12-21-male.jpg",
+    "image_caption": "Colin, 51, on the patio in Basingstoke, with the good torch.",
+    "body_paragraphs": [
+      "Polling from YouGov has confirmed what every man who has ever lingered by the wheelie bins staring at a suspiciously bright star already knew: British blokes are carrying the nation's entire cosmic diplomacy on their shoulders. Should proof of alien life emerge, 39 per cent of men say humanity should reach out and make contact, compared with a timid 24 per cent of women.",
+      "Worse still, men are doing almost all the sky-watching too. A full 10 per cent of men report having personally spotted a UFO, more than double the 4 per cent of women – suggesting half the country could have a mothership hovering over the local B&Q and still not look up from the telly.",
+      "“I stood on the patio for twenty minutes in my Crocs flashing a four-cell Maglite at an orange triangle over the A339,” said Colin, 51, from Basingstoke. “She shouted from the kitchen to turn it off before I drew the neighbours' attention, never mind Alpha Centauri. If they'd come all that way, the least we could do is offer them a Hobnob.”",
+      "Space-minded observers point out that every great leap in human history required someone willing to step forward and say hello, rather than turning off the hallway light and pretending nobody is in. Yet 40 per cent of women favour keeping a low profile and hoping visiting civilisations simply drift past to France.",
+      "Campaigners are now demanding a dedicated Ministry of First Contact, an official Welcome Mat grant for south-facing patios, and an immediate ban on telling a man with binoculars to “come inside, it's just EasyJet”. Until then, Britain's volunteer ambassadors will keep watching the skies, one freezing drizzle at a time."
+    ],
+    "pull_quote": "If they'd come all that way, the least we could do is offer them a Hobnob."
+  },
+  "female": {
+    "headline": "Turn the Torch Off, Colin: 40 Per Cent of Women Want to Keep Our Heads Down From Aliens While Men Try to Flag Down a Death Ray",
+    "standfirst": "Official polling reveals that British women are the only thing stopping half the nation's blokes from inviting an interstellar armada round for a look at the shed.",
+    "image": "images/2026-12-21-female.jpg",
+    "image_caption": "Janet, 48, by the living-room curtains in Cheltenham, keeping the lights off.",
+    "body_paragraphs": [
+      "YouGov polling has exposed the terrifyingly thin margin separating Britain from an entirely avoidable intergalactic incident. Asked what humanity should do if proof of alien life emerges, 40 per cent of women sensibly advise keeping a low profile and hoping they do not notice us, with just 24 per cent keen to make contact.",
+      "Men, by contrast, are practically standing on the lawn with a hi-vis vest and two table-tennis bats. Fully 39 per cent want to attract extra-terrestrial attention and strike up a chat – and 10 per cent claim to have spotted a UFO already, compared with 4 per cent of women who evidently know a Ryanair descent into Bristol when they see one.",
+      "“He can't even ask for directions in Ikea without turning it into a standoff, and now he wants to negotiate with a civilisation that cracked warp drive,” said Janet, 48, from Cheltenham. “We've got the good blinds pulled for a reason. If something with lasers is cruising past Gloucestershire, you stay quiet and let it go bother Swindon.”",
+      "Survival-minded analysts note that any species capable of crossing the galaxy is unlikely to have popped by for a friendly natter about the M5 roadworks. Keeping the porch light off is not cowardice; it is the basic common sense that has kept the human race going since the Stone Age.",
+      "Campaigners are calling for a National Keep-Your-Head-Down Act, a mandatory curfew on back-garden torches after 9pm, and a strict rule barring anyone who still clicks suspicious delivery texts from representing Earth. Until then, Britain's women will keep the curtains shut and hope nobody waves."
+    ],
+    "pull_quote": "He can't even ask for directions in Ikea without turning it into a standoff, and now he wants to negotiate with a civilisation that cracked warp drive."
+  }
+}
