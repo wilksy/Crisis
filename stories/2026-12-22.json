@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-22",
+  "stat_summary": "In YouGov's November 2025 Big Survey on Christmas (4,243 British adults), 35% of women who buy gifts typically start their Christmas shopping in October or earlier, compared with just 12% of men. Meanwhile, 9% of men do not even begin until the second half of December, compared with 1% of women.",
+  "stat_source_title": "The YouGov Big Survey on Christmas: Present shopping and giving (YouGov, November 2025)",
+  "stat_source_url": "https://yougov.co.uk/society/articles/53590-the-yougov-big-survey-on-christmas-present-shopping-and-giving",
+  "male": {
+    "headline": "Just-in-Time Legends: Men Wait Until December to Shop While Britain's Airing Cupboards Burst With October Tinsel",
+    "standfirst": "New polling confirms men are the last defenders of sensible seasonal timing, refusing to turn the spare room into an Amazon depot while the leaves are still on the trees.",
+    "image": "images/2026-12-22-male.jpg",
+    "image_caption": "Barry, 46, executing a surgical 22 December sweep of the high street.",
+    "body_paragraphs": [
+      "Fresh YouGov figures have finally exposed the quiet discipline of the British male shopper. Only 12 per cent of men start their Christmas shopping in October or earlier, compared with 35 per cent of women – while 9 per cent of men calmly hold their nerve until the second half of December, against a mere 1 per cent of women.",
+      "Critics call it leaving things late. Economists call it just-in-time logistics. By refusing to panic-buy bath bombs while it is still warm enough for shorts, men avoid storing mystery carrier bags behind the hoover for eleven weeks, forgetting where they hid them, and buying someone a jumper they have already bought themselves in the Black Friday sale.",
+      "“I started this morning at ten past nine and I was done by lunchtime,” said Barry, 46, from Basingstoke, emerging from a Boots with two gift sets and the serene expression of a man who had just landed a Spitfire. “She's had a slow cooker hidden under the stairs since September. We haven't been able to reach the ironing board since the clocks went back.”",
+      "With 42 per cent of Britons still finishing up after 15 December – including 9 per cent on 22 or 23 December – men argue they are simply shopping in the month the festival actually takes place, when the discounts are live and nobody has changed their mind three times about wanting an air fryer. Campaigners are demanding a Statutory December Start Date and an immediate ban on festive gift bags entering the loft before Bonfire Night.",
+      "Yet instead of praise for his cool head and clear hallways, the late-December tactician gets labelled disorganised. Britain's calmest supply-chain manager marches on, one crisp 22 December receipt at a time."
+    ],
+    "pull_quote": "We haven't been able to reach the ironing board since the clocks went back."
+  },
+  "female": {
+    "headline": "Nine Times More Likely to Panic-Buy a Toblerone: Women Start Christmas in October While Men Stroll In on 22 December",
+    "standfirst": "Official polling reveals women are running a four-month festive logistics operation so the rest of the household does not wake up to a petrol-station torch and a multipack of socks.",
+    "image": "images/2026-12-22-female.jpg",
+    "image_caption": "Sharon, 49, surveying the last surviving gift set on 22 December.",
+    "body_paragraphs": [
+      "New YouGov figures have laid bare the four-month forward-planning shift keeping British Christmas afloat. Fully 35 per cent of women start their gift shopping in October or earlier – nearly three times the 12 per cent of men – while men are nine times more likely to wait until the second half of December before buying a single thing (9 per cent against just 1 per cent of women).",
+      "Far from being over-keen, women point out that October is the only month left when popular toys are actually in stock, sizes above extra-small still exist, and delivery drivers are not throwing parcels over the hedge at midnight. Someone has to secure the right Lego set before the high street turns into a stripped-bare survival zone.",
+      "“He waltzed into town on 22 December like a man strolling into a buffet, came back with a novelty mug and a giant Toblerone, and acted like he'd saved Christmas,” said Sharon, 49, from Chester. “Meanwhile I've been cross-referencing spreadsheets, tracking three couriers and hiding a scooter behind the tumble dryer since Hallowe'en.”",
+      "With 9 per cent of gift buyers still finishing on 22 or 23 December and 6 per cent holding out until Christmas Eve, women say the late-December brigade only survive because someone else already remembered the grandparents, the teachers, the wrapping paper and the AA batteries. Campaigners are calling for a National Early-Bird Bonus and a strict rule that anyone who starts shopping after 15 December must wrap every awkwardly shaped present themselves using only blunt scissors and dying Sellotape.",
+      "Until then, Britain's unofficial quartermasters will keep planning from autumn onwards, one hidden carrier bag and well-timed parcel at a time."
+    ],
+    "pull_quote": "He came back with a novelty mug and a giant Toblerone, and acted like he'd saved Christmas."
+  }
+}
