@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-23",
+  "stat_summary": "A 2025 YouGov survey found that 62% of British men consider themselves generally DIY-capable, compared with 47% of women. Among cohabiting couples, 77% of men say they put up shelves themselves while 69% of women say their partner does it, whereas painting and decorating is the only polled task where cohabiting women are more likely to do it themselves (44%) than leave it to their partner (35%).",
+  "stat_source_title": "YouGov, How capable are Britons at DIY? (2025)",
+  "stat_source_url": "https://yougov.co.uk/society/articles/51355-how-capable-are-britons-at-diy",
+  "male": {
+    "headline": "Britain's Unpaid Masonry Brigade: 77 Per Cent of Cohabiting Men Put Up the Shelves While Everyone Else Steps Back With a Mug of Tea",
+    "standfirst": "Official polling has finally exposed the quiet structural crisis gripping Britain's semi-detached homes, and it is being held up entirely by rawlplugs and male stoicism.",
+    "image": "images/2026-12-23-male.jpg",
+    "image_caption": "Terry, 51, covered in 1930s plaster dust and bracing for the verdict on whether it's drooping on the left.",
+    "body_paragraphs": [
+      "A major YouGov survey has confirmed what every bloke clutching a masonry drill on a wet Sunday afternoon already knew: men are single-handedly keeping Britain's shelves from crashing onto the laminate. Among cohabiting couples, 77 per cent of men say they put up shelves themselves, compared with just 13 per cent of women, while 69 per cent of cohabiting women cheerfully report that their partner handles it.",
+      "That means millions of British men are effectively on an unpaid weekend retainer as domestic structural engineers, summoned at short notice to drill into crumbling 1930s plaster that turns to digestive biscuit dust the moment a bit touches it. Even among single households, 59 per cent of men put up their own shelves against 32 per cent of women, suggesting the drill-and-rawlplug reflex is practically hereditary.",
+      "“I spent four hours in the loft finding the right wall plugs, two trips to B&Q and a full afternoon covered in brick dust,” said Terry, 51, from Basingstoke. “She walked in, squinted for half a second and asked if it was drooping on the left. Not even a chocolate hobnob.”",
+      "While 62 per cent of men describe themselves as generally DIY-capable – versus 47 per cent of women – critics point out that capability has merely got them conscripted into every job involving a ladder, a spirit level or an instruction booklet printed in four Scandinavian languages. Just 6 per cent of cohabiting men say their partner would put up a shelf for them.",
+      "Campaigners are now demanding a National Rawlplug Allowance and a statutory rule barring anyone who did not hold the vacuum nozzle under the drill from commenting on whether the shelf is level. Until then, Britain's silent masonry corps will keep squinting at bubbles, one mysteriously spare screw at a time."
+    ],
+    "pull_quote": "She walked in, squinted for half a second and asked if it was drooping on the left. Not even a chocolate hobnob."
+  },
+  "female": {
+    "headline": "Masking Tape Martyrs: Women Do the Painting and Decorating While Men Bask in Fifteen Minutes of Power-Tool Glory",
+    "standfirst": "New polling shows men rate themselves far more DIY-capable than women, mostly because nobody counts four hours of cutting in behind a radiator as real work.",
+    "image": "images/2026-12-23-female.jpg",
+    "image_caption": "Wendy, 46, on coat two of Egyptian Cotton while the floating shelf hero looks for his tape measure.",
+    "body_paragraphs": [
+      "Official polling has at last laid bare the great British DIY confidence trick. According to YouGov, 62 per cent of men happily declare themselves generally DIY-capable, compared with 47 per cent of women – even though only 9 per cent of Britons overall claim to be “very” capable, meaning a heroic amount of male competence is being powered by sheer optimism and a cordless drill.",
+      "Dig into the tasks and the division of labour becomes glaring. Men overwhelmingly claim the noisy, theatrical jobs like putting up a single shelf – 77 per cent of cohabiting men say they do it themselves – a fifteen-minute burst of drilling, sawdust and standing back with hands on hips. Yet painting and decorating is the sole DIY task polled where cohabiting women are more likely to do it themselves (44 per cent) than leave it to their partner (35 per cent).",
+      "“He put up one floating shelf in the downstairs loo, left a screwdriver on the stairs for three weeks and still brings it up at dinner parties,” said Wendy, 46, from Cheltenham. “Meanwhile I have sanded, primed, masked and put two coats of Egyptian Cotton on the entire hallway, and apparently that's just ‘freshening it up’.”",
+      "While 19 per cent of cohabiting men admit their partner usually handles the painting and decorating – far higher than the 2 to 8 per cent who say so for other tasks – the hours of moving sofas, wrestling dust sheets and painting neatly around light switches rarely earn the same reverence as owning an impact driver. Worse, women are left quietly budgeting for a real tradesperson when the “quick fix” starts leaking.",
+      "Campaigners are calling for a Cut-In Equality Act and an immediate ban on referring to six hours with a roller as “the fun bit”. Until then, Britain's unpaid decorating corps will keep washing brushes in the utility sink while the hero of the floating shelf looks for his tape measure."
+    ],
+    "pull_quote": "He put up one floating shelf in the downstairs loo, left a screwdriver on the stairs for three weeks and still brings it up at dinner parties."
+  }
+}
