@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-24",
+  "stat_summary": "A December 2025 YouGov survey of British adults found that 58 per cent of women say they love or like to dance, compared with just 25 per cent of men, while men are more than three times as likely to say they dislike dancing (43 per cent versus 13 per cent). Women are also nearly twice as likely to rate themselves as good dancers (31 per cent versus 16 per cent) and favour a fast dance over a slow one by 35 per cent to 6 per cent, compared with 18 per cent to 12 per cent among men.",
+  "stat_source_title": "YouGov UK: How do Britons feel about dancing? (December 2025)",
+  "stat_source_url": "https://yougov.co.uk/society/articles/53771-how-do-britons-feel-about-dancing",
+  "male": {
+    "headline": "Dragged by the Wrist: 43 Per Cent of Men Dislike Dancing, Yet Britain Still Treats the Coat-Guard as a Criminal",
+    "standfirst": "New YouGov figures confirm that men are more than three times as likely as women to dislike dancing – and yet not one wedding DJ has ever respected the perimeter.",
+    "image": "images/2026-12-24-male.jpg",
+    "image_caption": "Barry, 49, holding the line, three coats and a pint of Moretti.",
+    "body_paragraphs": [
+      "Official polling from YouGov has finally put numbers on Britain's quietest festive ordeal. While 58 per cent of women say they love or like to dance, just 25 per cent of men feel the same – and 43 per cent of men actively dislike dancing, more than three times the female rate of 13 per cent. Only 16 per cent of men even believe they are any good at it, which suggests that staying near the buffet is not stubbornness at all, but a public service.",
+      "“I had three winter coats over my left arm, a clutch bag under my chin and a pint of Moretti in my only free hand, and she still tried to drag me into ‘Dancing Queen’,” said Barry, 49, from Stockport. “I wasn't sulking. I was running a cloakroom.”",
+      "The figures also expose a brutal mismatch in tempo. Women favour a fast dance over a slow one by 35 per cent to 6 per cent, whereas men are far more evenly split, with 18 per cent preferring a fast number and 12 per cent opting for a slow dance. In practice, that means a man who might just survive a dignified sway to Lionel Richie is instead frogmarched into a high-impact cardio routine in stiff brogues, while 59 per cent of Britons admit they feel uncomfortable dancing at a work party anyway.",
+      "Campaigners are now demanding a Right to Stand Near the Bar Act, complete with designated “non-boogie zones” at every hotel function room and a legally binding ban on the phrase “oh, come on, it's ABBA”. Until then, Britain's unpaid security perimeter will keep nodding politely from the carpet, one rescued handbag at a time."
+    ],
+    "pull_quote": "I wasn't sulking. I was running a cloakroom."
+  },
+  "female": {
+    "headline": "Carrying the Floor Alone: Women Enjoy Dancing at More Than Twice the Male Rate While the Blokes Guard the Sausage Rolls",
+    "standfirst": "YouGov polling reveals that British women are single-handedly keeping every party alive while a wall of motionless men treats the dancefloor like a minefield.",
+    "image": "images/2026-12-24-female.jpg",
+    "image_caption": "Tracey, 43, keeping the hotel disco alive single-handedly.",
+    "body_paragraphs": [
+      "New YouGov research has confirmed what anyone who has ever tried to get a British party going already knew by 9.15pm. A clear majority of women – 58 per cent – say they love or like to dance, compared with just 25 per cent of men. Nearly twice as many women as men rate themselves as good dancers (31 per cent against 16 per cent), leaving women to generate roughly 90 per cent of the nation's festive atmosphere on their own.",
+      "“Five of us did forty minutes of disco in block heels around a pile of handbags while six grown men stood by the fire exit nodding like dashboard dogs,” said Tracey, 43, from Norwich. “Then ‘Mr Brightside’ came on at quarter to midnight and suddenly they wanted a round of applause for jumping up and down.”",
+      "The pace gap only makes the burden heavier. More than a third of women (35 per cent) prefer a fast dance, compared with just 6 per cent who favour a slow one, while 43 per cent of men admit they dislike dancing altogether. That leaves women doing the heavy aerobic lifting from the first track of the DJ's set to the last, while the male contingent stands two metres off the parquet inspecting their watches and claiming they are “guarding the drinks”.",
+      "Campaigners are calling for a Mandatory Two-Song Levy at all weddings and Christmas dos, under which any man who refuses to leave the buffet before 10.30pm forfeits his claim to the remaining pigs in blankets. Until then, Britain's unofficial entertainment committee will keep the disco turning, one solo rendition of Whitney Houston at a time."
+    ],
+    "pull_quote": "Six grown men stood by the fire exit nodding like dashboard dogs."
+  }
+}
