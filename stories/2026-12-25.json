@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-25",
+  "stat_summary": "A December 2022 YouGov RealTime survey of British adults found that 45 per cent of men consider Die Hard to be a Christmas film, compared with just 29 per cent of women. Overall, 37 per cent of Britons class the 1988 film as a Christmas movie while 46 per cent do not, with 18 per cent citing a Christmas setting as a key ingredient of a festive film, 15 per cent a central Christmas theme, and 13 per cent suitability for the whole family.",
+  "stat_source_title": "YouGov UK: Britons don't think Die Hard is a Christmas film, but the results are close (December 2022)",
+  "stat_source_url": "https://yougov.co.uk/entertainment/articles/44821-brits-dont-think-die-hard-christmas-film-results-a",
+  "male": {
+    "headline": "Yippee-Ki-Denied: 45 Per Cent of Men Know Die Hard Is a Christmas Film, Yet Britain Still Bans It From the Telly",
+    "standfirst": "YouGov polling confirms that men are far more likely than women to respect basic film facts – and yet one man trying to get home for Christmas still cannot get past the sofa veto.",
+    "image": "images/2026-12-25-male.jpg",
+    "image_caption": "Dave, 46, clutching the Sky remote and a three-page defence of Nakatomi Plaza.",
+    "body_paragraphs": [
+      "Official YouGov polling has exposed Britain's most brazen Christmas Day miscarriage of justice. Nearly half of British men – 45 per cent – correctly identify Die Hard as a Christmas film, compared with just 29 per cent of women, leaving millions of blokes to watch their cast-iron festive classic overruled before the turkey has even cooled.",
+      "“It's set at a Christmas Eve office party, there are four Christmas songs on the soundtrack, and the whole plot is a bloke trying to get home to his wife for the holidays,” said Dave, 46, from Coventry, still nursing a lukewarm Bailey's after losing a 4pm remote-control vote to Love Actually. “He literally writes 'Ho-Ho-Ho' on a jumper. What more do they want, a talking snowman?”",
+      "Even the facts are on the blokes' side. Both Die Hard director John McTiernan and scriptwriter Steven De Souza have confirmed it is a Christmas movie, and only 6 per cent of Britons believe Father Christmas has to appear for a film to qualify. Yet despite 18 per cent of the public agreeing that a Christmas setting is a key ingredient – and 62 per cent happily waving Bad Santa through the gates – 46 per cent of the country still denies John McClane his rightful place between the King's Speech and the Quality Street tin.",
+      "Campaigners are demanding a Statutory Festive Classification Act and an immediate ban on calling a film “not Christmassy” simply because it contains fewer than three weeping bakers in Vermont. Until then, Britain's last defenders of cinematic accuracy will sit quietly on the settee, whispering “welcome to the party, pal” to an empty mug of gravy."
+    ],
+    "pull_quote": "He literally writes 'Ho-Ho-Ho' on a jumper. What more do they want, a talking snowman?"
+  },
+  "female": {
+    "headline": "Tinsel on a Machine Gun: Nearly Half of Men Try to Smuggle Die Hard Onto the Christmas Day Telly",
+    "standfirst": "YouGov figures reveal that 45 per cent of men still insist a 1988 skyscraper shootout is a festive classic, while British women fight to keep Christmas afternoon safe for Nan.",
+    "image": "images/2026-12-25-female.jpg",
+    "image_caption": "Helen, 48, drawing a firm line between festive cheer and an air vent.",
+    "body_paragraphs": [
+      "YouGov research has finally quantified Britain's most predictable December hijack. While just 29 per cent of women consider Die Hard to be a Christmas film, a staggering 45 per cent of men insist the 1988 action thriller belongs on the festive schedule – a 16-point gap that turns every living room in the land into a hostage negotiation by 3.30pm.",
+      "“Putting a Santa hat on a dead mercenary does not make it The Snowman,” said Helen, 48, from Cheltenham, who spent twenty minutes defending Home Alone from a laminated PowerPoint argument. “He just wants to watch Bruce Willis crawl through an air vent in a vest while my mum is trying to eat her Viennetta.”",
+      "The survey shows British women are simply applying common sense. When asked what actually makes a Christmas movie, 15 per cent of Britons say a Christmas theme must be central to the story, 13 per cent say it must be suitable for the whole family, and 10 per cent insist on a feelgood factor – none of which sits comfortably alongside a film that originally carried an 18 certificate in the UK. By contrast, 82 per cent of Britons agree Home Alone is a proper Christmas film and 54 per cent back Love Actually, neither of which requires explaining plastic explosives to an eight-year-old.",
+      "Campaigners are now calling for a Christmas Remote Protection Order, under which any man who utters the phrase “technically it's set on Christmas Eve” loses voting rights on the evening film until Boxing Day. Until then, Britain's guardians of festive standards will hold the line, one fiercely guarded screening of Elf at a time."
+    ],
+    "pull_quote": "Putting a Santa hat on a dead mercenary does not make it The Snowman."
+  }
+}
