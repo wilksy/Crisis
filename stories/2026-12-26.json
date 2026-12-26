@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-26",
+  "stat_summary": "A December 2020 YouGov survey of British adults found that women are nearly twice as likely as men to have re-gifted an unwanted present (52 per cent vs 27 per cent). Close to two-thirds of women (64 per cent) consider re-gifting acceptable, compared with half of men (50 per cent), while 60 per cent of Britons overall say they would not be upset if a present they gave was passed on.",
+  "stat_source_title": "YouGov UK: Is it acceptable to re-gift presents? (December 2020)",
+  "stat_source_url": "https://yougov.co.uk/consumer/articles/33440-it-acceptable-re-gift-presents",
+  "male": {
+    "headline": "Loyal to the Last Gift Set: Only 27 Per Cent of Men Have Ever Re-Gifted a Present, While Over Half of Women Run a Cupboard Wrapping Ring",
+    "standfirst": "YouGov polling confirms that British men honour every present to the bitter end, while a ruthless shadow economy of recycled candles hums quietly behind the airing-cupboard door.",
+    "image": "images/2026-12-26-male.jpg",
+    "image_caption": "Nigel, 51, standing by the 2019 toiletry set he still refuses to betray.",
+    "body_paragraphs": [
+      "Official YouGov figures have blown the lid off Britain's quietest Boxing Day scandal. Only 27 per cent of British men say they have ever passed an unwanted present on to somebody else, compared with 52 per cent of women – meaning women are nearly twice as likely to be running a high-turnover gift-laundering operation out of the spare bedroom.",
+      "“My sister-in-law bought me a sandalwood beard-oil set in 2019 and I haven't had a beard since 1998,” said Nigel, 51, from Basingstoke, gesturing solemnly at a bathroom shelf sagging under six years of untouched gift boxes. “Do I pass it on? No. It sits there with dignity, because a present is a sacred bond, not a hot potato.”",
+      "The same survey reveals that while 64 per cent of women consider re-gifting acceptable, only half of men – 50 per cent – agree, leaving millions of blokes wondering whether the prosecco flute set they queued for in John Lewis is already earmarked for someone's aunt in Preston. Even more alarmingly, 60 per cent of Britons now claim they would not be upset if their gift was passed on, suggesting the nation's moral compass has been quietly swapped for a roll of Sellotape and a spare gift bag.",
+      "Campaigners are demanding a Gift Provenance Act requiring every present handed over in December to carry a tamper-proof wax seal and a full list of previous owners. Until then, Britain's last men of honour will stand guard over their novelty mugs, faithful to the last bath bomb."
+    ],
+    "pull_quote": "It sits there with dignity, because a present is a sacred bond, not a hot potato."
+  },
+  "female": {
+    "headline": "Keeping Britain Out of Landfill: 52 Per Cent of Women Re-Home Unwanted Presents While Men Hoard Six Years of Unopened Shower Gel",
+    "standfirst": "YouGov figures expose who is actually running Britain's circular gift economy on Boxing Day, and who is turning the bathroom shelf into a museum of unopened toiletries.",
+    "image": "images/2026-12-26-female.jpg",
+    "image_caption": "Sandra, 49, conducting the annual Boxing Day airing-cupboard stocktake.",
+    "body_paragraphs": [
+      "YouGov research has finally credited British women with the unpaid environmental logistics work keeping half the nation's mismatched presents out of landfill. More than half of women – 52 per cent – have re-gifted a present, nearly double the 27 per cent of men who have ever lifted a finger to re-home an unwanted scented candle.",
+      "“If my brother-in-law buys me another lavender foot-spa kit, I am not going to bury it in the garden out of politeness,” said Sandra, 49, from Stockport, calmly logging three vanilla jar candles into a colour-coded airing-cupboard ledger. “I'll match it to Denise at book club, who loves lavender, and nobody has to watch a perfectly good gift fossilise behind the cistern for a decade.”",
+      "Common sense is firmly on the women's side. Nearly two-thirds of women – 64 per cent – see re-gifting as acceptable, compared with 50 per cent of men, and 60 per cent of Britons overall say they would not be upset if a present they gave was passed on to someone who actually wanted it. Yet rather than thanking the women quietly keeping track of who gave what so no biscuit tin ever returns to its sender, Britain's men cling to four unopened novelty mugs and call it loyalty.",
+      "Campaigners are calling for a National Circular Gift Charter and a Boxing Day tax rebate for any woman maintaining an airing cupboard of emergency birthday prosecco. Until then, the country's unofficial redistribution network will keep working, one carefully untagged gift bag at a time."
+    ],
+    "pull_quote": "If my brother-in-law buys me another lavender foot-spa kit, I am not going to bury it in the garden out of politeness."
+  }
+}
